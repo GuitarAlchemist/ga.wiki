@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-20 08:51:12 -0400 | Stephane Pareilleux | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
 | 2026-03-15 02:02:42 -0400 | Stephane Pareilleux | Merge pull request #12 from GuitarAlchemist/docs/ix-ml-pipeline |
 | 2026-03-15 02:02:26 -0400 | Stephane Pareilleux | docs: add ix ML integration section to README |
 | 2026-03-15 02:01:48 -0400 | Stephane Pareilleux | feat: declarative agent definitions from Markdown + YAML frontmatter |
@@ -25,7 +26,6 @@
 | 2026-03-06 00:37:12 -0500 | Stephane Pareilleux | refactor(planning): unify product planning to docs/plans + BACKLOG.md |
 | 2026-03-06 00:31:10 -0500 | Stephane Pareilleux | refactor(planning): unify product planning to docs/plans + BACKLOG.md |
 | 2026-03-02 18:25:26 -0500 | Stephane Pareilleux | docs(architecture): [Antigravity] Define configuration ownership boundaries for plugin marketplace MVP |
-| 2026-03-02 18:21:31 -0500 | Stephane Pareilleux | feat(api): [Antigravity] Add OpenAPI annotations and docs to MusicTheory.Service |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-20 12:27 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-20 12:55 UTC.*
