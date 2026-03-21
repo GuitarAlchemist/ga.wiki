@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-20 19:53:13 -0400 | Stephane Pareilleux | chore: Bump Demerzel submodule to latest (cycle 002) |
+| 2026-03-20 19:52:49 -0400 | Stephane Pareilleux | feat: Add Demerzel governance scaffolding — CLAUDE.md, personas, state dir |
+| 2026-03-20 19:51:24 -0400 | Stephane Pareilleux | chore: Update .gitignore for agent skills, models, and generated content |
 | 2026-03-20 08:51:12 -0400 | Stephane Pareilleux | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
 | 2026-03-15 02:02:42 -0400 | Stephane Pareilleux | Merge pull request #12 from GuitarAlchemist/docs/ix-ml-pipeline |
 | 2026-03-15 02:02:26 -0400 | Stephane Pareilleux | docs: add ix ML integration section to README |
@@ -23,9 +26,6 @@
 | 2026-03-07 13:44:58 -0500 | Stephane Pareilleux | Merge pull request #3 from GuitarAlchemist/add-claude-github-actions-1772909072402 |
 | 2026-03-07 13:44:34 -0500 | Stephane Pareilleux | "Claude Code Review workflow" |
 | 2026-03-07 13:44:33 -0500 | Stephane Pareilleux | "Claude PR Assistant workflow" |
-| 2026-03-06 00:37:12 -0500 | Stephane Pareilleux | refactor(planning): unify product planning to docs/plans + BACKLOG.md |
-| 2026-03-06 00:31:10 -0500 | Stephane Pareilleux | refactor(planning): unify product planning to docs/plans + BACKLOG.md |
-| 2026-03-02 18:25:26 -0500 | Stephane Pareilleux | docs(architecture): [Antigravity] Define configuration ownership boundaries for plugin marketplace MVP |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-20 13:04 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-21 06:44 UTC.*
