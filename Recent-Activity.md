@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-03-20 19:53:13 -0400 | Stephane Pareilleux | chore: Bump Demerzel submodule to latest (cycle 002) |
-| 2026-03-20 19:52:49 -0400 | Stephane Pareilleux | feat: Add Demerzel governance scaffolding — CLAUDE.md, personas, state dir |
-| 2026-03-20 19:51:24 -0400 | Stephane Pareilleux | chore: Update .gitignore for agent skills, models, and generated content |
-| 2026-03-20 08:51:12 -0400 | Stephane Pareilleux | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
-| 2026-03-15 02:02:42 -0400 | Stephane Pareilleux | Merge pull request #12 from GuitarAlchemist/docs/ix-ml-pipeline |
-| 2026-03-15 02:02:26 -0400 | Stephane Pareilleux | docs: add ix ML integration section to README |
-| 2026-03-15 02:01:48 -0400 | Stephane Pareilleux | feat: declarative agent definitions from Markdown + YAML frontmatter |
-| 2026-03-14 21:30:18 -0400 | Stephane Pareilleux | Merge pull request #11 from GuitarAlchemist/feat/demerzel-governance |
-| 2026-03-14 21:29:51 -0400 | Stephane Pareilleux | feat: add Demerzel governance submodule + ix MCP federation |
-| 2026-03-14 11:55:01 -0400 | Stephane Pareilleux | feat: streaming, sessions, cross-agent delegation, persistent memory + fix VoicingComfortService DI |
-| 2026-03-13 22:09:19 -0400 | Stephane Pareilleux | feat: probabilistic grammar pipeline — Bayesian weighted rules, replicator dynamics, harmonic fitness |
-| 2026-03-11 00:12:20 -0400 | Stephane Pareilleux | feat(chatbot): GAL DSL, Ollama refactor, VoicingComfortSkill, chord diagrams, scale overlay |
-| 2026-03-09 19:52:20 -0400 | Stephane Pareilleux | feat(ag-ui): true token streaming via ProductionOrchestrator.AnswerStreamingAsync |
-| 2026-03-09 19:28:09 -0400 | Stephane Pareilleux | feat(ag-ui): AG-UI protocol integration — agent-native chat UI with domain chord events |
-| 2026-03-07 21:40:41 -0500 | Stephane Pareilleux | feat(rag): ingest content YAML files into vector knowledge base |
-| 2026-03-07 21:40:31 -0500 | Stephane Pareilleux | feat(scales): Ian Ring scale IDs + MCP lookup tools |
-| 2026-03-07 16:42:10 -0500 | Stephane Pareilleux | feat(chatbot): orchestration extraction, GA Language DSL, compound engineering flywheel (#2) |
-| 2026-03-07 13:44:58 -0500 | Stephane Pareilleux | Merge pull request #3 from GuitarAlchemist/add-claude-github-actions-1772909072402 |
-| 2026-03-07 13:44:34 -0500 | Stephane Pareilleux | "Claude Code Review workflow" |
-| 2026-03-07 13:44:33 -0500 | Stephane Pareilleux | "Claude PR Assistant workflow" |
+| 2026-03-28 01:42:45 -0400 | Stephane Pareilleux | feat: double-click planet/moon in 3D to fly camera to it |
+| 2026-03-28 01:28:51 -0400 | Stephane Pareilleux | fix: planet zoom — freeze solar system, fly camera, resume after 1.5s |
+| 2026-03-28 01:28:15 -0400 | Stephane Pareilleux | fix: planet zoom — calculate fly direction from camera to planet world position |
+| 2026-03-28 01:26:41 -0400 | Stephane Pareilleux | fix: planet click → just fly camera there, no complexity |
+| 2026-03-28 01:23:33 -0400 | Stephane Pareilleux | fix: solar system 5x bigger (0.03 → 0.15) — planets actually visible |
+| 2026-03-28 01:21:11 -0400 | Stephane Pareilleux | fix: remove tracking indicator + increase planet zoom distance |
+| 2026-03-28 01:18:34 -0400 | Stephane Pareilleux | fix: disable live cloud updates — Mercator projection causes blurry Earth |
+| 2026-03-28 01:15:19 -0400 | Stephane Pareilleux | fix: disable planet tracking entirely — was causing freezes and jitter |
+| 2026-03-28 01:13:05 -0400 | Stephane Pareilleux | fix: disable Demerzel critic overlay (driver already disabled) |
+| 2026-03-28 01:11:32 -0400 | Stephane Pareilleux | fix: freeze after minutes — eliminate per-frame Vector3 allocations |
+| 2026-03-28 01:07:20 -0400 | Stephane Pareilleux | fix: Earth spinning too fast + disable Demerzel driver (causing freezes) |
+| 2026-03-28 01:05:22 -0400 | Stephane Pareilleux | fix: extreme phone jitter — snap camera instead of lerp during tracking |
+| 2026-03-28 01:03:34 -0400 | Stephane Pareilleux | fix: Earth freezes — wrap animation loop and IXQL driver in try/catch |
+| 2026-03-28 00:59:16 -0400 | Stephane Pareilleux | fix: Earth blurry — cloud extraction was too aggressive, washing out surface |
+| 2026-03-28 00:42:58 -0400 | Stephane Pareilleux | feat: realistic sun photosphere + Earth cloud/border toggles |
+| 2026-03-28 00:24:12 -0400 | Stephane Pareilleux | feat: Demerzel IXQL driver — rule-based self-healing, no LLM needed |
+| 2026-03-28 00:05:32 -0400 | Stephane Pareilleux | feat: visual critic falls back to Ollama when Claude credits exhausted |
+| 2026-03-27 23:58:25 -0400 | Stephane Pareilleux | fix: server startup — copy missing runtimeconfig.json + use port 5232 |
+| 2026-03-27 22:50:42 -0400 | Stephane Pareilleux | fix: extreme camera jitter on phone during planet tracking |
+| 2026-03-27 22:42:49 -0400 | Stephane Pareilleux | feat: Demerzel self-improvement overlay + camera jitter fix |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-22 20:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-28 06:26 UTC.*

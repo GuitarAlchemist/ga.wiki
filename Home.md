@@ -8,18 +8,12 @@
 
 # Guitar Alchemist
 
-An AI-powered music theory and guitar learning platform built with .NET 9, React, and cutting-edge AI technologies.
+An AI-powered music theory and guitar learning platform built with .NET 10, React, and cutting-edge AI technologies.
 
-## ix ML Integration
+## Live Demos
 
-GA is connected to [ix](https://github.com/GuitarAlchemist/ix) (39 Rust ML tools) via MCP federation. Key capabilities for music analysis:
-
-- **`ix_ml_pipeline`** — One-call ML pipeline: classify chord progressions, cluster voicings, analyze harmonic complexity
-- **`ix_fft`** — Spectral analysis of audio/harmonic data
-- **`ix_kmeans`** — Cluster chord voicings by timbral similarity
-- **Governance** — Operations governed by [Demerzel](https://github.com/GuitarAlchemist/Demerzel) constitution
-
-Use `/ix-ml-builder`, `/federation-music`, or `/federation-discover` to explore.
+- [**Prime Radiant**](https://demos.guitaralchemist.com/test/prime-radiant) — 3D governance visualization with Demerzel AI, solar system, Seldon analytics
+- [**All Demos**](https://demos.guitaralchemist.com/test) — Component test pages: fretboard, solar system, nature simulations, music theory
 
 
 ## Development Guide
