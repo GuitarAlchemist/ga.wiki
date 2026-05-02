@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-02 17:33:47 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
+| 2026-05-02 13:30:45 -0400 | Stephane Pareilleux | feat(PrimeRadiant): voicing cloud — Phase 2 of ix → GA voicings integration |
 | 2026-04-30 05:28:16 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-30 [skip ci] |
 | 2026-04-30 01:25:15 -0400 | Stephane Pareilleux | feat(VoicingsScatterPlot): canvas-based renderer for large t-SNE artifacts |
 | 2026-04-30 04:07:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-30 [skip ci] |
@@ -24,8 +26,6 @@
 | 2026-04-20 04:07:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
 | 2026-04-20 00:04:22 -0400 | Stephane Pareilleux | docs(plans): Harmonic Nebula — resolve open questions, Phase 1 scaffolded |
 | 2026-04-20 03:57:03 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
-| 2026-04-19 23:54:13 -0400 | Stephane Pareilleux | docs(plans): OPTIC-K corpus visualization — Harmonic Nebula |
-| 2026-04-20 03:41:34 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-02 04:35 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-02 20:15 UTC.*
