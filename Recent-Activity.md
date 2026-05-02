@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-03-28 01:42:45 -0400 | Stephane Pareilleux | feat: double-click planet/moon in 3D to fly camera to it |
-| 2026-03-28 01:28:51 -0400 | Stephane Pareilleux | fix: planet zoom — freeze solar system, fly camera, resume after 1.5s |
-| 2026-03-28 01:28:15 -0400 | Stephane Pareilleux | fix: planet zoom — calculate fly direction from camera to planet world position |
-| 2026-03-28 01:26:41 -0400 | Stephane Pareilleux | fix: planet click → just fly camera there, no complexity |
-| 2026-03-28 01:23:33 -0400 | Stephane Pareilleux | fix: solar system 5x bigger (0.03 → 0.15) — planets actually visible |
-| 2026-03-28 01:21:11 -0400 | Stephane Pareilleux | fix: remove tracking indicator + increase planet zoom distance |
-| 2026-03-28 01:18:34 -0400 | Stephane Pareilleux | fix: disable live cloud updates — Mercator projection causes blurry Earth |
-| 2026-03-28 01:15:19 -0400 | Stephane Pareilleux | fix: disable planet tracking entirely — was causing freezes and jitter |
-| 2026-03-28 01:13:05 -0400 | Stephane Pareilleux | fix: disable Demerzel critic overlay (driver already disabled) |
-| 2026-03-28 01:11:32 -0400 | Stephane Pareilleux | fix: freeze after minutes — eliminate per-frame Vector3 allocations |
-| 2026-03-28 01:07:20 -0400 | Stephane Pareilleux | fix: Earth spinning too fast + disable Demerzel driver (causing freezes) |
-| 2026-03-28 01:05:22 -0400 | Stephane Pareilleux | fix: extreme phone jitter — snap camera instead of lerp during tracking |
-| 2026-03-28 01:03:34 -0400 | Stephane Pareilleux | fix: Earth freezes — wrap animation loop and IXQL driver in try/catch |
-| 2026-03-28 00:59:16 -0400 | Stephane Pareilleux | fix: Earth blurry — cloud extraction was too aggressive, washing out surface |
-| 2026-03-28 00:42:58 -0400 | Stephane Pareilleux | feat: realistic sun photosphere + Earth cloud/border toggles |
-| 2026-03-28 00:24:12 -0400 | Stephane Pareilleux | feat: Demerzel IXQL driver — rule-based self-healing, no LLM needed |
-| 2026-03-28 00:05:32 -0400 | Stephane Pareilleux | feat: visual critic falls back to Ollama when Claude credits exhausted |
-| 2026-03-27 23:58:25 -0400 | Stephane Pareilleux | fix: server startup — copy missing runtimeconfig.json + use port 5232 |
-| 2026-03-27 22:50:42 -0400 | Stephane Pareilleux | fix: extreme camera jitter on phone during planet tracking |
-| 2026-03-27 22:42:49 -0400 | Stephane Pareilleux | feat: Demerzel self-improvement overlay + camera jitter fix |
+| 2026-04-30 05:28:16 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-30 [skip ci] |
+| 2026-04-30 01:25:15 -0400 | Stephane Pareilleux | feat(VoicingsScatterPlot): canvas-based renderer for large t-SNE artifacts |
+| 2026-04-30 04:07:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-30 [skip ci] |
+| 2026-04-30 00:04:52 -0400 | Stephane Pareilleux | feat(ga-client): render OPTIC-K t-SNE projection at /demos/voicings-corpus |
+| 2026-04-29 22:25:11 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-29 [skip ci] |
+| 2026-04-29 18:21:52 -0400 | Stephane Pareilleux | feat(FretboardVoicingsCLI): add --weights-config flag for OPTIC-K rebuild overrides |
+| 2026-04-29 18:21:52 -0400 | Stephane Pareilleux | docs(invariants-catalog): mark #25 and #32 as PASS — verified by ix-optick-invariants |
+| 2026-04-25 17:20:22 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-25 [skip ci] |
+| 2026-04-25 13:17:24 -0400 | Stephane Pareilleux | fix(dev): make start-dev.ps1 slot-aware so GaApi launches correctly |
+| 2026-04-25 16:36:00 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-25 [skip ci] |
+| 2026-04-25 12:33:22 -0400 | Stephane Pareilleux | chore(mcp): clear /doctor warnings — plugin layout, env wiring, dedup |
+| 2026-04-20 21:36:53 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
+| 2026-04-20 17:33:52 -0400 | Stephane Pareilleux | fix(ga-client): add /test/harmonic-nebula route alongside /demos/ |
+| 2026-04-20 21:23:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
+| 2026-04-20 17:20:08 -0400 | Stephane Pareilleux | feat(demos): Harmonic Nebula Phase 2 scaffold + /test table polish |
+| 2026-04-20 04:07:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
+| 2026-04-20 00:04:22 -0400 | Stephane Pareilleux | docs(plans): Harmonic Nebula — resolve open questions, Phase 1 scaffolded |
+| 2026-04-20 03:57:03 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
+| 2026-04-19 23:54:13 -0400 | Stephane Pareilleux | docs(plans): OPTIC-K corpus visualization — Harmonic Nebula |
+| 2026-04-20 03:41:34 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-28 06:26 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-02 04:35 UTC.*

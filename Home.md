@@ -20,53 +20,53 @@ An AI-powered music theory and guitar learning platform built with .NET 10, Reac
 
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guitar Alchemist — .NET 10 / C# 14 solution with F# DSL layer, React frontend, and Aspire orchestration.
 
-## Commands
+## Build & Run
 
-### Build & Run
 ```powershell
-# Full solution build (.NET 10, all targets)
-dotnet build AllProjects.slnx -c Debug
-
-# Start all services via Aspire (MongoDB, GaApi, Chatbot, dashboards)
-pwsh Scripts/start-all.ps1 -Dashboard
-
-# Daily dev restart without rebuild
-pwsh Scripts/start-all.ps1 -NoBuild -Dashboard
-
-# One-time setup (install prereqs, restore NuGet/npm, build)
-pwsh Scripts/setup-dev-environment.ps1
+dotnet build AllProjects.slnx -c Debug          # full build
+pwsh Scripts/start-all.ps1 -Dashboard           # start all services via Aspire
+pwsh Scripts/start-all.ps1 -NoBuild -Dashboard  # daily dev restart
 ```
 
-### Testing
+## Test
+
 ```powershell
-# Full test suite
-dotnet test AllProjects.slnx
-pwsh Scripts/run-all-tests.ps1
-
-# Backend only (faster)
-pwsh Scripts/run-all-tests.ps1 -BackendOnly -SkipBuild
-
-# Playwright E2E only
-pwsh Scripts/run-all-tests.ps1 -PlaywrightOnly
-
-# Single test class
-dotnet test --filter "FullyQualifiedName~GrothendieckServiceTests"
-
-# Single test method
-dotnet test --filter "FullyQualifiedName~GrothendieckServiceTests.ComputeICV.ShouldComputeICV_ForCMajorScale"
+dotnet test AllProjects.slnx                    # full suite
+pwsh Scripts/run-all-tests.ps1 -BackendOnly -SkipBuild   # backend only (faster)
+dotnet test --filter "FullyQualifiedName~<name>"          # single test
 ```
 
-### Code Quality
-```powershell
-# Format (run before committing; pre-commit hook enforces this)
-dotnet format AllProjects.slnx
+## Verify before claiming success
 
-# Verify format without changing files (used in CI)
-dotnet format AllProjects.slnx --verify-no-changes
+`dotnet build AllProjects.slnx -c Debug` and `dotnet test AllProjects.slnx` must pass. Frontend: `npm run build && npm run lint` in `ReactComponents/ga-react-components`.
 
-# Install pre-commit hook (enforces format + build on each commit)
-pwsh Scripts/install-git-hooks.ps1
+## Architecture
+
+Five-layer strict bottom-up dependency model:
+
+1. **Core** — `GA.Core`, `GA.Domain.Core` (pure primitives: Note, Interval, Fretboard)
+2. **Domain** — `GA.Business.Core`, `GA.Business.Config`, `GA.BSP.Core` (logic, YAML, BSP)
+3. **Analysis** — `GA.Business.Core.Harmony`, `GA.Business.Core.Fretboard` (chord/scale, voice leading, spectral)
+4. **AI/ML** — `GA.Business.ML` (embeddings, vector search, RAG, OPTIC-K schema)
+5. **Orchestration** — `GA.Business.Core.Orchestration`, `GA.Business.Assets`, `GA.Business.Intelligence`
+
+**Rule**: AI code in layer 4. Orchestration in layer 5. Never in lower layers.
+
+Apps live in `Apps/`: `ga-server/GaApi` (ASP.NET + SignalR + GraphQL), `GaChatbot`, `ga-client` (React + R3F), `GaMusicTheoryLsp` (F#), `AllProjects.AppHost` (Aspire).
+
+## Conventions
+
+- **C# 14 / .NET 10**: `<Nullable>enable</Nullable>`, file-scoped namespaces with `using` inside, `record` for DTOs, primary constructors, `[]` collection expressions, `System.Threading.Lock`, zero-warnings policy.
+- **Railway-Oriented Programming**: Services return `Result<T,E>` / `Try<T>` / `Validation<T>` / `Option<T>` from `GA.Core.Functional`. `throw` only at system boundaries.
+- **F#** (`GA.Business.DSL`, `GA.Business.Config`): 4-space indent, `[<CLIMutable>]` on YAML records, PascalCase YAML keys, hardcoded fallback if YAML missing.
+- **Frontend**: React 18, TypeScript strict, MUI v5 (`sx` prop only), R3F (no state in `useFrame`), no `any`.
+
+## OPTIC-K
+
+228-dim musical embedding (v1.7). Canonical schema: `Common/GA.Business.ML/Embeddings/EmbeddingSchema.cs`. Never change dimension without coordinated re-index.
+
+## Planning & Commits
 
 [Full CLAUDE.md](https://github.com/GuitarAlchemist/ga/blob/master/CLAUDE.md)

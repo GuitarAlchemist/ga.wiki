@@ -11,8 +11,11 @@
 .agent/workflows
 .claude
 .claude-plugin
-.claude-plugin/plugins
 .claude/commands
+.claude/skills
+.playwright-mcp
+.superpowers
+.superpowers/brainstorm
 AllProjects.AppHost
 AllProjects.AppHost/Properties
 AllProjects.ServiceDefaults
@@ -25,6 +28,8 @@ Apps/GaMusicTheoryLsp
 Apps/InteractiveTutorial
 Apps/ScenesService
 Apps/VoicingSearchDemo
+Apps/demerzel-agent
+Apps/demerzel-bridge
 Apps/ga-client
 Apps/ga-dashboard
 Apps/ga-graphiti-service
@@ -38,11 +43,6 @@ Benchmarks/GA.Domain.Core.Benchmarks
 ChordSystemTest
 Common
 Common/GA.Application
-Common/GA.BSP.Core
-Common/GA.Business.AI
-Common/GA.Business.Analytics
-Common/GA.Business.Assets
-Common/GA.Business.Config
 ```
 
 ---
