@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-02 22:18:03 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
+| 2026-05-02 18:15:19 -0400 | Stephane Pareilleux | feat(chatbot): ix algebra fast-path + nebula sidekick + configurable proxy host (#59) |
+| 2026-05-02 22:10:44 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
+| 2026-05-02 18:07:49 -0400 | Stephane Pareilleux | chore: WIP triage — config, gitignore, doc archive, playwright cleanup (#58) |
+| 2026-05-02 20:21:18 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
+| 2026-05-02 16:18:27 -0400 | Stephane Pareilleux | feat(qa): Phase 0 — QA Architect Tribunal scaffolding (#57) |
 | 2026-05-02 17:33:47 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
 | 2026-05-02 13:30:45 -0400 | Stephane Pareilleux | feat(PrimeRadiant): voicing cloud — Phase 2 of ix → GA voicings integration |
 | 2026-04-30 05:28:16 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-30 [skip ci] |
@@ -20,12 +26,6 @@
 | 2026-04-25 16:36:00 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-25 [skip ci] |
 | 2026-04-25 12:33:22 -0400 | Stephane Pareilleux | chore(mcp): clear /doctor warnings — plugin layout, env wiring, dedup |
 | 2026-04-20 21:36:53 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
-| 2026-04-20 17:33:52 -0400 | Stephane Pareilleux | fix(ga-client): add /test/harmonic-nebula route alongside /demos/ |
-| 2026-04-20 21:23:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
-| 2026-04-20 17:20:08 -0400 | Stephane Pareilleux | feat(demos): Harmonic Nebula Phase 2 scaffold + /test table polish |
-| 2026-04-20 04:07:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
-| 2026-04-20 00:04:22 -0400 | Stephane Pareilleux | docs(plans): Harmonic Nebula — resolve open questions, Phase 1 scaffolded |
-| 2026-04-20 03:57:03 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-02 20:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-02 22:22 UTC.*

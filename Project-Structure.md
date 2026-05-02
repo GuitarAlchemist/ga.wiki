@@ -25,6 +25,7 @@ Apps/GaChatbot
 Apps/GaChatbotCli
 Apps/GaCli
 Apps/GaMusicTheoryLsp
+Apps/GaQaMcp
 Apps/InteractiveTutorial
 Apps/ScenesService
 Apps/VoicingSearchDemo
@@ -42,7 +43,6 @@ Benchmarks
 Benchmarks/GA.Domain.Core.Benchmarks
 ChordSystemTest
 Common
-Common/GA.Application
 ```
 
 ---
