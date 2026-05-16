@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-05-02 22:18:03 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
-| 2026-05-02 18:15:19 -0400 | Stephane Pareilleux | feat(chatbot): ix algebra fast-path + nebula sidekick + configurable proxy host (#59) |
-| 2026-05-02 22:10:44 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
-| 2026-05-02 18:07:49 -0400 | Stephane Pareilleux | chore: WIP triage — config, gitignore, doc archive, playwright cleanup (#58) |
-| 2026-05-02 20:21:18 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
-| 2026-05-02 16:18:27 -0400 | Stephane Pareilleux | feat(qa): Phase 0 — QA Architect Tribunal scaffolding (#57) |
-| 2026-05-02 17:33:47 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-02 [skip ci] |
-| 2026-05-02 13:30:45 -0400 | Stephane Pareilleux | feat(PrimeRadiant): voicing cloud — Phase 2 of ix → GA voicings integration |
-| 2026-04-30 05:28:16 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-30 [skip ci] |
-| 2026-04-30 01:25:15 -0400 | Stephane Pareilleux | feat(VoicingsScatterPlot): canvas-based renderer for large t-SNE artifacts |
-| 2026-04-30 04:07:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-30 [skip ci] |
-| 2026-04-30 00:04:52 -0400 | Stephane Pareilleux | feat(ga-client): render OPTIC-K t-SNE projection at /demos/voicings-corpus |
-| 2026-04-29 22:25:11 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-29 [skip ci] |
-| 2026-04-29 18:21:52 -0400 | Stephane Pareilleux | feat(FretboardVoicingsCLI): add --weights-config flag for OPTIC-K rebuild overrides |
-| 2026-04-29 18:21:52 -0400 | Stephane Pareilleux | docs(invariants-catalog): mark #25 and #32 as PASS — verified by ix-optick-invariants |
-| 2026-04-25 17:20:22 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-25 [skip ci] |
-| 2026-04-25 13:17:24 -0400 | Stephane Pareilleux | fix(dev): make start-dev.ps1 slot-aware so GaApi launches correctly |
-| 2026-04-25 16:36:00 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-25 [skip ci] |
-| 2026-04-25 12:33:22 -0400 | Stephane Pareilleux | chore(mcp): clear /doctor warnings — plugin layout, env wiring, dedup |
-| 2026-04-20 21:36:53 +0000 | github-actions[bot] | chore(quality): snapshot 2026-04-20 [skip ci] |
+| 2026-05-13 00:45:37 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-13 [skip ci] |
+| 2026-05-12 20:40:03 -0400 | Stephane Pareilleux | chore(gitignore): ignore transient agent/runtime traces (#200) |
+| 2026-05-12 20:39:45 -0400 | Stephane Pareilleux | refactor(icv): dual-format ParseIcv + ComputeIcvString helper (Step 1 of plan) (#199) |
+| 2026-05-12 23:42:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-12 19:39:57 -0400 | Stephane Pareilleux | fix(ci): override AI:ChatProvider=ollama in TestWebApplicationFactory (#198) |
+| 2026-05-12 13:08:40 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-12 09:05:43 -0400 | Stephane Pareilleux | fix(voicing-search): paren tokenization + drop2 alias (ICV deferred) (#186) |
+| 2026-05-12 03:29:54 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-11 23:26:57 -0400 | Stephane Pareilleux | chore(tests): move ModalCharacteristicIntervalServiceTests to ML.Tests (#197) |
+| 2026-05-12 03:02:04 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-11 22:59:01 -0400 | Stephane Pareilleux | feat(memory): wire MemoryHook to SearchHybridAsync (#196) |
+| 2026-05-12 02:52:41 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-11 22:49:47 -0400 | Stephane Pareilleux | feat(memory): hybrid BM25 + cosine search (v0.4) (#195) |
+| 2026-05-12 02:49:02 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-11 22:43:03 -0400 | Stephane Pareilleux | docs(plan): auto-extract preferences from conversation (design only) (#194) |
+| 2026-05-11 22:43:00 -0400 | Stephane Pareilleux | feat(routing): expand corpus to ~10 prompts/intent (v0.5) (#193) |
+| 2026-05-12 02:29:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-11 22:26:52 -0400 | Stephane Pareilleux | feat(orchestrator): RememberThis priority fix + shared test harness (#192) |
+| 2026-05-12 02:08:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-11 22:05:00 -0400 | Stephane Pareilleux | fix(routing): close adv-4 — Mixolydian flavor brighten rock → progressionmood (#191) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-02 22:22 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-16 00:14 UTC.*

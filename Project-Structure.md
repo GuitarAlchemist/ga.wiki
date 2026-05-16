@@ -11,6 +11,7 @@
 .agent/workflows
 .claude
 .claude-plugin
+.claude/agents
 .claude/commands
 .claude/skills
 .playwright-mcp
@@ -22,8 +23,10 @@ AllProjects.ServiceDefaults
 Apps
 Apps/FloorManager
 Apps/GaChatbot
+Apps/GaChatbot.Api
 Apps/GaChatbotCli
 Apps/GaCli
+Apps/GaMemoryCli
 Apps/GaMusicTheoryLsp
 Apps/GaQaMcp
 Apps/InteractiveTutorial
@@ -40,9 +43,6 @@ Apps/sound-bank-service
 Assets
 Assets/Downloaded
 Benchmarks
-Benchmarks/GA.Domain.Core.Benchmarks
-ChordSystemTest
-Common
 ```
 
 ---
