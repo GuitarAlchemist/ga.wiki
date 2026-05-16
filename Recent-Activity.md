@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-15 20:14:56 -0400 | Stephane Pareilleux | fix(chatbot): set Chatbot:PathBase=/chatbot as default in appsettings.json (#214) |
 | 2026-05-13 00:45:37 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-13 [skip ci] |
 | 2026-05-12 20:40:03 -0400 | Stephane Pareilleux | chore(gitignore): ignore transient agent/runtime traces (#200) |
 | 2026-05-12 20:39:45 -0400 | Stephane Pareilleux | refactor(icv): dual-format ParseIcv + ComputeIcvString helper (Step 1 of plan) (#199) |
@@ -25,7 +26,6 @@
 | 2026-05-12 02:29:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
 | 2026-05-11 22:26:52 -0400 | Stephane Pareilleux | feat(orchestrator): RememberThis priority fix + shared test harness (#192) |
 | 2026-05-12 02:08:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
-| 2026-05-11 22:05:00 -0400 | Stephane Pareilleux | fix(routing): close adv-4 — Mixolydian flavor brighten rock → progressionmood (#191) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-16 00:14 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-16 00:15 UTC.*
