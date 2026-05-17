@@ -8,65 +8,69 @@
 
 # Guitar Alchemist
 
-An AI-powered music theory and guitar learning platform built with .NET 10, React, and cutting-edge AI technologies.
+AI-augmented music theory and guitar learning platform — **.NET 10 / C# 14 backend**, **F# DSL** for music theory primitives, **React 18 + Vite frontend**, Aspire-orchestrated. Part of a four-repo ecosystem (`ga` + [`ix`](https://github.com/GuitarAlchemist/ix) Rust ML + [`Demerzel`](https://github.com/GuitarAlchemist/Demerzel) governance + [`tars`](https://github.com/GuitarAlchemist/tars) F# theory validator).
 
-## Live Demos
+> **Agent-facing canonical docs:** [`CLAUDE.md`](./CLAUDE.md) (~70 lines, breadcrumb-style) and [`AGENTS.md`](./AGENTS.md) (full development guidelines).
 
-- [**Prime Radiant**](https://demos.guitaralchemist.com/test/prime-radiant) — 3D governance visualization with Demerzel AI, solar system, Seldon analytics
-- [**All Demos**](https://demos.guitaralchemist.com/test) — Component test pages: fretboard, solar system, nature simulations, music theory
+## Live demos
+
+- [**Chatbot**](https://demos.guitaralchemist.com/chatbot/) — music theory Q&A with skill-routed responses (chord voicings, modes, scales, voice-leading, circle of fifths, improvisation choices, …) and a live agentic trace.
+- [**Inverse Kinematics**](https://demos.guitaralchemist.com/test/inverse-kinematics) — 3D anatomically-modeled left hand on a fretboard, MCP-controllable via `window.__gaIK`.
+- [**Prime Radiant**](https://demos.guitaralchemist.com/test/prime-radiant) — 3D governance + solar system visualization with Demerzel AI overlay.
+- [**Component test pages**](https://demos.guitaralchemist.com/test) — fretboard, OPTIC-K embedding browser, nature simulations, more.
 
 
 ## Development Guide
 
 # CLAUDE.md
 
-Guitar Alchemist — .NET 10 / C# 14 solution with F# DSL layer, React frontend, and Aspire orchestration.
+Guitar Alchemist — .NET 10 / C# 14 + F# DSL + React frontend, Aspire orchestrated.
 
-## Build & Run
-
-```powershell
-dotnet build AllProjects.slnx -c Debug          # full build
-pwsh Scripts/start-all.ps1 -Dashboard           # start all services via Aspire
-pwsh Scripts/start-all.ps1 -NoBuild -Dashboard  # daily dev restart
-```
-
-## Test
+## Build, test, verify
 
 ```powershell
-dotnet test AllProjects.slnx                    # full suite
-pwsh Scripts/run-all-tests.ps1 -BackendOnly -SkipBuild   # backend only (faster)
-dotnet test --filter "FullyQualifiedName~<name>"          # single test
+dotnet build AllProjects.slnx -c Debug           # full build
+dotnet test  AllProjects.slnx                    # full suite
+pwsh Scripts/start-all.ps1 -Dashboard            # start all services via Aspire
+pwsh Scripts/run-all-tests.ps1 -BackendOnly -SkipBuild   # faster, backend only
 ```
 
-## Verify before claiming success
+**Verify before claiming success.** `dotnet build AllProjects.slnx -c Debug` and `dotnet test AllProjects.slnx` must pass. Frontend: `npm run build && npm run lint` in `ReactComponents/ga-react-components`.
 
-`dotnet build AllProjects.slnx -c Debug` and `dotnet test AllProjects.slnx` must pass. Frontend: `npm run build && npm run lint` in `ReactComponents/ga-react-components`.
+## Architecture (breadcrumb)
 
-## Architecture
-
-Five-layer strict bottom-up dependency model:
-
-1. **Core** — `GA.Core`, `GA.Domain.Core` (pure primitives: Note, Interval, Fretboard)
-2. **Domain** — `GA.Business.Core`, `GA.Business.Config`, `GA.BSP.Core` (logic, YAML, BSP)
-3. **Analysis** — `GA.Business.Core.Harmony`, `GA.Business.Core.Fretboard` (chord/scale, voice leading, spectral)
-4. **AI/ML** — `GA.Business.ML` (embeddings, vector search, RAG, OPTIC-K schema)
-5. **Orchestration** — `GA.Business.Core.Orchestration`, `GA.Business.Assets`, `GA.Business.Intelligence`
-
-**Rule**: AI code in layer 4. Orchestration in layer 5. Never in lower layers.
-
-Apps live in `Apps/`: `ga-server/GaApi` (ASP.NET + SignalR + GraphQL), `GaChatbot`, `ga-client` (React + R3F), `GaMusicTheoryLsp` (F#), `AllProjects.AppHost` (Aspire).
-
-## Conventions
-
-- **C# 14 / .NET 10**: `<Nullable>enable</Nullable>`, file-scoped namespaces with `using` inside, `record` for DTOs, primary constructors, `[]` collection expressions, `System.Threading.Lock`, zero-warnings policy.
-- **Railway-Oriented Programming**: Services return `Result<T,E>` / `Try<T>` / `Validation<T>` / `Option<T>` from `GA.Core.Functional`. `throw` only at system boundaries.
-- **F#** (`GA.Business.DSL`, `GA.Business.Config`): 4-space indent, `[<CLIMutable>]` on YAML records, PascalCase YAML keys, hardcoded fallback if YAML missing.
-- **Frontend**: React 18, TypeScript strict, MUI v5 (`sx` prop only), R3F (no state in `useFrame`), no `any`.
+Strict bottom-up five-layer model. **Rule: AI code in layer 4 (`GA.Business.ML`). Orchestration in layer 5. Never in lower layers.** Full layer map + conventions: [docs/architecture/layers.md](docs/architecture/layers.md).
 
 ## OPTIC-K
 
-240-dim musical embedding (`OPTIC-K-v1.8`). Canonical schema: `Common/GA.Business.ML/Embeddings/EmbeddingSchema.cs` — read `TotalDimension` and `Version` constants, do not hardcode. v1.8 (2026-04-19) added a 12-dim `ROOT` partition at slots 228–239 to carry root pitch class outside `STRUCTURE`, closing the T-invariance gap that 91% of same-PC-set cross-instrument voicings exposed in invariant test #25. Never change dimension without coordinated re-index.
+240-dim musical embedding (`OPTIC-K-v1.8`). Canonical schema: `Common/GA.Business.ML/Embeddings/EmbeddingSchema.cs` — read `TotalDimension` and `Version` constants, do not hardcode. **One-way door: never change dimension without coordinated re-index.**
 
-## Planning & Commits
+## Planning & commits
+
+- Ideas → `BACKLOG.md` → `/feature` skill → `docs/plans/YYYY-MM-DD-<type>-<name>-plan.md`. Archive: `docs/archive/`.
+- Past fixes / learnings: `docs/solutions/` (YAML frontmatter: `module`, `tags`, `problem_type`).
+- Commits: Conventional (`feat:`, `fix:`, etc.). PR includes impact, `Fixes #N`, key test output, UI captures.
+- Pre-commit hook (`pwsh Scripts/install-git-hooks.ps1`) enforces `dotnet format` + build.
+- Language standards: `.agent/skills/`. Governance: `demerzel-*` skills.
+
+## Cross-repo (breadcrumb)
+
+Sibling repos: **ix** (`../ix/`, Rust ML), **Demerzel** (`../Demerzel/`, governance + IXQL), **tars** (`../tars/`, F# theory validator). Contracts at `docs/contracts/`. Drafts marked v0.1.x are NOT frozen — only freeze at the explicit Phase 4 milestone of the owning plan.
+
+## AI surfaces (breadcrumb)
+
+Three surfaces in this workspace: Antigravity native, Claude Code, Augment. Split is documented in [docs/methodology/ai-surfaces.md](docs/methodology/ai-surfaces.md). Hand off via `Scripts/antigravity-bridge.ps1`.
+
+## Karpathy 6 Rules — AI coding discipline
+
+Apply to every code-touching turn:
+
+1. **Think before coding.** State your interpretation + assumptions; ask one clarifying question if ambiguous; wait for confirmation.
+2. **Simplicity first.** Minimum code that solves the exact problem. No speculative features, no future-proofing.
+3. **Surgical changes only.** Only modify code directly related to the request.
+4. **Goal-driven execution.** Every task → verifiable success criteria. Use `/goal <condition>` (v2.1.139+) to mechanize. "Task completed" ≠ "goal achieved."
+5. **Frame problem before solution.** Who is in pain, what changes for them. Check prior art first: `Common/GA.Business.Core/Analysis/**`, `docs/methodology/**`.
+6. **Instrument + log one-way doors.** Metric-moving changes declare baseline + direction + guardrail (baselines under `state/quality/`). Non-trivial plans record reversibility + revisit trigger; one-way doors (OPTIC-K dims, schema changes, public APIs, pricing) require explicit sign-off.
+
 
 [Full CLAUDE.md](https://github.com/GuitarAlchemist/ga/blob/master/CLAUDE.md)

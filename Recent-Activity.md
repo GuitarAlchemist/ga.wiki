@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-05-15 20:14:56 -0400 | Stephane Pareilleux | fix(chatbot): set Chatbot:PathBase=/chatbot as default in appsettings.json (#214) |
-| 2026-05-13 00:45:37 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-13 [skip ci] |
-| 2026-05-12 20:40:03 -0400 | Stephane Pareilleux | chore(gitignore): ignore transient agent/runtime traces (#200) |
-| 2026-05-12 20:39:45 -0400 | Stephane Pareilleux | refactor(icv): dual-format ParseIcv + ComputeIcvString helper (Step 1 of plan) (#199) |
-| 2026-05-12 23:42:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
-| 2026-05-12 19:39:57 -0400 | Stephane Pareilleux | fix(ci): override AI:ChatProvider=ollama in TestWebApplicationFactory (#198) |
-| 2026-05-12 13:08:40 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
-| 2026-05-12 09:05:43 -0400 | Stephane Pareilleux | fix(voicing-search): paren tokenization + drop2 alias (ICV deferred) (#186) |
-| 2026-05-12 03:29:54 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
-| 2026-05-11 23:26:57 -0400 | Stephane Pareilleux | chore(tests): move ModalCharacteristicIntervalServiceTests to ML.Tests (#197) |
-| 2026-05-12 03:02:04 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
-| 2026-05-11 22:59:01 -0400 | Stephane Pareilleux | feat(memory): wire MemoryHook to SearchHybridAsync (#196) |
-| 2026-05-12 02:52:41 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
-| 2026-05-11 22:49:47 -0400 | Stephane Pareilleux | feat(memory): hybrid BM25 + cosine search (v0.4) (#195) |
-| 2026-05-12 02:49:02 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
-| 2026-05-11 22:43:03 -0400 | Stephane Pareilleux | docs(plan): auto-extract preferences from conversation (design only) (#194) |
-| 2026-05-11 22:43:00 -0400 | Stephane Pareilleux | feat(routing): expand corpus to ~10 prompts/intent (v0.5) (#193) |
-| 2026-05-12 02:29:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
-| 2026-05-11 22:26:52 -0400 | Stephane Pareilleux | feat(orchestrator): RememberThis priority fix + shared test harness (#192) |
-| 2026-05-12 02:08:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-12 [skip ci] |
+| 2026-05-17 17:36:03 -0400 | Stephane Pareilleux | feat(install-audit): close ga's review-independence deduction (96 → 100) (#267) |
+| 2026-05-17 20:03:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-05-17 16:00:33 -0400 | Stephane Pareilleux | feat(loop-kit): propagate supervised-loop kit to GA (Phase 5.5 adjacent-repo rollout) (#266) |
+| 2026-05-17 19:12:26 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-05-17 15:07:23 -0400 | Stephane Pareilleux | feat(bsp-doom): v2 rebuild — usable scene + GA palette + key/mode rooms (#264) |
+| 2026-05-17 15:07:00 -0400 | Stephane Pareilleux | fix(prime-radiant): probe /api/health instead of /api/chatbot/status (#265) |
+| 2026-05-17 06:53:50 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-05-17 [skip ci] |
+| 2026-05-17 06:26:14 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-05-17 02:23:38 -0400 | Stephane Pareilleux | fix(music-hierarchy): GraphQL schema drift + column realignment (#263) |
+| 2026-05-17 06:10:08 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-05-17 02:07:34 -0400 | Stephane Pareilleux | fix(ecosystem-roadmap): responsive layout + tree panel polish (#262) |
+| 2026-05-17 04:15:22 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-05-17 00:12:35 -0400 | Stephane Pareilleux | fix(chatbot): 4 findings from multi-LLM review of skill code (#260) |
+| 2026-05-17 04:07:05 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-05-17 00:04:14 -0400 | Stephane Pareilleux | fix(#235): add GaChatbot.Api + Tests to AllProjects.slnx (#259) |
+| 2026-05-17 04:00:20 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-05-16 23:57:38 -0400 | Stephane Pareilleux | fix(ik): add thumb (2 bones), drop tip Y to touch strings, lengthen finger bones (#258) |
+| 2026-05-17 03:53:04 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-05-16 23:50:24 -0400 | Stephane Pareilleux | docs: plan for IK rigged-hand model swap |
+| 2026-05-17 02:56:26 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-16 00:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-17 21:36 UTC.*
