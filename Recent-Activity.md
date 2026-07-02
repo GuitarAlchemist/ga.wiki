@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-05-17 17:36:03 -0400 | Stephane Pareilleux | feat(install-audit): close ga's review-independence deduction (96 → 100) (#267) |
-| 2026-05-17 20:03:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
-| 2026-05-17 16:00:33 -0400 | Stephane Pareilleux | feat(loop-kit): propagate supervised-loop kit to GA (Phase 5.5 adjacent-repo rollout) (#266) |
-| 2026-05-17 19:12:26 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
-| 2026-05-17 15:07:23 -0400 | Stephane Pareilleux | feat(bsp-doom): v2 rebuild — usable scene + GA palette + key/mode rooms (#264) |
-| 2026-05-17 15:07:00 -0400 | Stephane Pareilleux | fix(prime-radiant): probe /api/health instead of /api/chatbot/status (#265) |
-| 2026-05-17 06:53:50 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-05-17 [skip ci] |
-| 2026-05-17 06:26:14 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
-| 2026-05-17 02:23:38 -0400 | Stephane Pareilleux | fix(music-hierarchy): GraphQL schema drift + column realignment (#263) |
-| 2026-05-17 06:10:08 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
-| 2026-05-17 02:07:34 -0400 | Stephane Pareilleux | fix(ecosystem-roadmap): responsive layout + tree panel polish (#262) |
-| 2026-05-17 04:15:22 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
-| 2026-05-17 00:12:35 -0400 | Stephane Pareilleux | fix(chatbot): 4 findings from multi-LLM review of skill code (#260) |
-| 2026-05-17 04:07:05 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
-| 2026-05-17 00:04:14 -0400 | Stephane Pareilleux | fix(#235): add GaChatbot.Api + Tests to AllProjects.slnx (#259) |
-| 2026-05-17 04:00:20 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
-| 2026-05-16 23:57:38 -0400 | Stephane Pareilleux | fix(ik): add thumb (2 bones), drop tip Y to touch strings, lengthen finger bones (#258) |
-| 2026-05-17 03:53:04 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
-| 2026-05-16 23:50:24 -0400 | Stephane Pareilleux | docs: plan for IK rigged-hand model swap |
-| 2026-05-17 02:56:26 +0000 | github-actions[bot] | chore(quality): snapshot 2026-05-17 [skip ci] |
+| 2026-07-02 03:40:57 +0000 | github-actions[bot] | chore(quality): snapshot 2026-07-02 [skip ci] |
+| 2026-07-02 03:38:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
+| 2026-07-02 03:38:10 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T03-38-08Z.json [skip ci] |
+| 2026-07-01 23:37:42 -0400 | Stephane Pareilleux | fix(ci): rebase-and-retry push in Quality Snapshot workflow (#501) |
+| 2026-07-02 02:17:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
+| 2026-07-02 02:16:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T02-16-42Z.json [skip ci] |
+| 2026-07-01 22:16:21 -0400 | Stephane Pareilleux | docs(backlog): park GaChatbot × Managed Agents assessment with revisit triggers (#500) |
+| 2026-07-02 02:07:37 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
+| 2026-07-02 02:07:22 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T02-07-21Z.json [skip ci] |
+| 2026-07-01 22:06:55 -0400 | Stephane Pareilleux | feat(devcontainer): Codespaces environment — .NET 10, Node LTS, pwsh, gh, claude (#499) |
+| 2026-07-02 01:41:43 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
+| 2026-07-02 01:41:31 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T01-41-30Z.json [skip ci] |
+| 2026-07-01 21:41:05 -0400 | Stephane Pareilleux | docs(solutions): AFK delegation chain — four silent failure modes fixed (#498) |
+| 2026-07-02 01:03:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
+| 2026-07-02 01:02:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T01-02-52Z.json [skip ci] |
+| 2026-07-01 21:02:29 -0400 | Stephane Pareilleux | fix(smoke): classify Cloudflare 52x/530 as infra-down, not regression (#497) |
+| 2026-07-01 21:46:31 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-01T21-46-28Z.json [skip ci] |
+| 2026-07-01 21:46:05 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-01 [skip ci] |
+| 2026-07-01 21:46:01 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-01T21-45-59Z.json [skip ci] |
+| 2026-07-01 17:45:52 -0400 | Stephane Pareilleux | ci: AFK router self-heal + dead-letter sweep, agent-blackbox parity with tars (#494) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-17 21:36 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-02 03:42 UTC.*

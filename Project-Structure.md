@@ -13,8 +13,13 @@
 .claude-plugin
 .claude/agents
 .claude/commands
+.claude/hooks
+.claude/local-template
 .claude/skills
+.claude/workflows
+.devcontainer
 .playwright-mcp
+.sentrux
 .superpowers
 .superpowers/brainstorm
 AllProjects.AppHost
@@ -38,11 +43,6 @@ Apps/ga-client
 Apps/ga-dashboard
 Apps/ga-graphiti-service
 Apps/ga-server
-Apps/hand-pose-service
-Apps/sound-bank-service
-Assets
-Assets/Downloaded
-Benchmarks
 ```
 
 ---
