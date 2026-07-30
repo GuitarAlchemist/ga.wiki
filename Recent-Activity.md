@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-07-02 03:40:57 +0000 | github-actions[bot] | chore(quality): snapshot 2026-07-02 [skip ci] |
-| 2026-07-02 03:38:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
-| 2026-07-02 03:38:10 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T03-38-08Z.json [skip ci] |
-| 2026-07-01 23:37:42 -0400 | Stephane Pareilleux | fix(ci): rebase-and-retry push in Quality Snapshot workflow (#501) |
-| 2026-07-02 02:17:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
-| 2026-07-02 02:16:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T02-16-42Z.json [skip ci] |
-| 2026-07-01 22:16:21 -0400 | Stephane Pareilleux | docs(backlog): park GaChatbot × Managed Agents assessment with revisit triggers (#500) |
-| 2026-07-02 02:07:37 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
-| 2026-07-02 02:07:22 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T02-07-21Z.json [skip ci] |
-| 2026-07-01 22:06:55 -0400 | Stephane Pareilleux | feat(devcontainer): Codespaces environment — .NET 10, Node LTS, pwsh, gh, claude (#499) |
-| 2026-07-02 01:41:43 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
-| 2026-07-02 01:41:31 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T01-41-30Z.json [skip ci] |
-| 2026-07-01 21:41:05 -0400 | Stephane Pareilleux | docs(solutions): AFK delegation chain — four silent failure modes fixed (#498) |
-| 2026-07-02 01:03:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-02 [skip ci] |
-| 2026-07-02 01:02:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-02T01-02-52Z.json [skip ci] |
-| 2026-07-01 21:02:29 -0400 | Stephane Pareilleux | fix(smoke): classify Cloudflare 52x/530 as infra-down, not regression (#497) |
-| 2026-07-01 21:46:31 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-01T21-46-28Z.json [skip ci] |
-| 2026-07-01 21:46:05 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-01 [skip ci] |
-| 2026-07-01 21:46:01 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-07-01T21-45-59Z.json [skip ci] |
-| 2026-07-01 17:45:52 -0400 | Stephane Pareilleux | ci: AFK router self-heal + dead-letter sweep, agent-blackbox parity with tars (#494) |
+| 2026-07-30 12:09:25 +0000 | github-actions[bot] | chore(presence): snapshot 2026-07-30T12:09Z [skip ci] |
+| 2026-07-30 10:29:07 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-07-30 10:14:56 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-30 [skip ci] |
+| 2026-07-30 09:35:15 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-30 [skip ci] |
+| 2026-07-30 08:06:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-30 [skip ci] |
+| 2026-07-29 10:42:30 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-07-29 10:31:45 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-29 [skip ci] |
+| 2026-07-29 10:02:48 +0000 | github-actions[bot] | chore(presence): snapshot 2026-07-29T10:02Z [skip ci] |
+| 2026-07-29 09:44:19 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-29 [skip ci] |
+| 2026-07-29 08:18:27 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-29 [skip ci] |
+| 2026-07-28 10:39:19 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-07-28 10:26:00 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-28 [skip ci] |
+| 2026-07-28 10:01:23 +0000 | github-actions[bot] | chore(presence): snapshot 2026-07-28T10:01Z [skip ci] |
+| 2026-07-28 09:41:33 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-28 [skip ci] |
+| 2026-07-28 08:13:09 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-28 [skip ci] |
+| 2026-07-27 11:29:06 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-07-27 11:19:24 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-07-27 [skip ci] |
+| 2026-07-27 11:11:43 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-27 [skip ci] |
+| 2026-07-27 10:49:24 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-27 [skip ci] |
+| 2026-07-27 09:28:10 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-27 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-02 03:42 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-30 13:01 UTC.*
