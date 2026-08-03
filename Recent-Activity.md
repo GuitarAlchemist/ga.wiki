@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-02 23:24:51 +0000 | github-actions[bot] | chore(presence): snapshot 2026-08-02T23:24Z [skip ci] |
+| 2026-08-02 10:00:44 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-08-02 09:49:28 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-08-02 [skip ci] |
+| 2026-08-02 09:15:43 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-08-02 [skip ci] |
+| 2026-08-02 08:04:01 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-08-02 [skip ci] |
+| 2026-08-01 23:24:11 +0000 | github-actions[bot] | chore(presence): snapshot 2026-08-01T23:24Z [skip ci] |
+| 2026-08-01 22:28:52 +0000 | github-actions[bot] | chore(quality): snapshot 2026-08-01 [skip ci] |
+| 2026-08-01 22:26:41 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-08-01T22-26-08Z.json [skip ci] |
+| 2026-08-01 22:26:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-08-01 [skip ci] |
+| 2026-08-01 18:25:45 -0400 | Stephane Pareilleux | ci: make the GA devcontainer executable in GitHub Actions (#624) |
+| 2026-08-01 14:03:21 +0000 | github-actions[bot] | chore(presence): snapshot 2026-08-01T14:03Z [skip ci] |
+| 2026-08-01 10:02:46 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-08-01 09:52:39 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-08-01 [skip ci] |
+| 2026-08-01 09:11:44 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-08-01 [skip ci] |
+| 2026-08-01 08:02:13 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-08-01 [skip ci] |
+| 2026-07-31 13:10:27 +0000 | github-actions[bot] | chore(presence): snapshot 2026-07-31T13:10Z [skip ci] |
 | 2026-07-31 10:42:53 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-07-31 10:29:43 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-31 [skip ci] |
 | 2026-07-31 09:50:08 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-31 [skip ci] |
 | 2026-07-31 08:32:13 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-31 [skip ci] |
-| 2026-07-30 12:09:25 +0000 | github-actions[bot] | chore(presence): snapshot 2026-07-30T12:09Z [skip ci] |
-| 2026-07-30 10:29:07 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-07-30 10:14:56 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-30 [skip ci] |
-| 2026-07-30 09:35:15 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-30 [skip ci] |
-| 2026-07-30 08:06:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-30 [skip ci] |
-| 2026-07-29 10:42:30 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-07-29 10:31:45 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-29 [skip ci] |
-| 2026-07-29 10:02:48 +0000 | github-actions[bot] | chore(presence): snapshot 2026-07-29T10:02Z [skip ci] |
-| 2026-07-29 09:44:19 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-29 [skip ci] |
-| 2026-07-29 08:18:27 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-29 [skip ci] |
-| 2026-07-28 10:39:19 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-07-28 10:26:00 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-28 [skip ci] |
-| 2026-07-28 10:01:23 +0000 | github-actions[bot] | chore(presence): snapshot 2026-07-28T10:01Z [skip ci] |
-| 2026-07-28 09:41:33 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-28 [skip ci] |
-| 2026-07-28 08:13:09 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-28 [skip ci] |
-| 2026-07-27 11:29:06 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-31 12:27 UTC.*
+*Auto-generated from git history. Last synced: 2026-08-03 04:46 UTC.*
