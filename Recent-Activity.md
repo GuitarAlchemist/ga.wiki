@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-08-02 23:24:51 +0000 | github-actions[bot] | chore(presence): snapshot 2026-08-02T23:24Z [skip ci] |
-| 2026-08-02 10:00:44 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-08-02 09:49:28 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-08-02 [skip ci] |
-| 2026-08-02 09:15:43 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-08-02 [skip ci] |
-| 2026-08-02 08:04:01 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-08-02 [skip ci] |
-| 2026-08-01 23:24:11 +0000 | github-actions[bot] | chore(presence): snapshot 2026-08-01T23:24Z [skip ci] |
-| 2026-08-01 22:28:52 +0000 | github-actions[bot] | chore(quality): snapshot 2026-08-01 [skip ci] |
-| 2026-08-01 22:26:41 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-08-01T22-26-08Z.json [skip ci] |
-| 2026-08-01 22:26:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-08-01 [skip ci] |
-| 2026-08-01 18:25:45 -0400 | Stephane Pareilleux | ci: make the GA devcontainer executable in GitHub Actions (#624) |
-| 2026-08-01 14:03:21 +0000 | github-actions[bot] | chore(presence): snapshot 2026-08-01T14:03Z [skip ci] |
-| 2026-08-01 10:02:46 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-08-01 09:52:39 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-08-01 [skip ci] |
-| 2026-08-01 09:11:44 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-08-01 [skip ci] |
-| 2026-08-01 08:02:13 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-08-01 [skip ci] |
-| 2026-07-31 13:10:27 +0000 | github-actions[bot] | chore(presence): snapshot 2026-07-31T13:10Z [skip ci] |
-| 2026-07-31 10:42:53 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-07-31 10:29:43 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-07-31 [skip ci] |
-| 2026-07-31 09:50:08 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-07-31 [skip ci] |
-| 2026-07-31 08:32:13 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-07-31 [skip ci] |
+| 2026-09-12 12:02:17 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-12 11:49:30 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-12 [skip ci] |
+| 2026-09-12 11:34:21 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-12 [skip ci] |
+| 2026-09-12 09:45:14 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-12 [skip ci] |
+| 2026-09-11 18:39:57 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-11T18:39Z [skip ci] |
+| 2026-09-11 12:42:20 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-11 12:28:31 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-11 [skip ci] |
+| 2026-09-11 12:09:33 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-11 [skip ci] |
+| 2026-09-11 10:10:40 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-11 [skip ci] |
+| 2026-09-10 14:31:42 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-10T14:31Z [skip ci] |
+| 2026-09-10 12:47:42 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-10 12:32:06 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-10 [skip ci] |
+| 2026-09-10 12:11:05 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-10 [skip ci] |
+| 2026-09-10 10:13:21 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-10 [skip ci] |
+| 2026-09-09 12:49:53 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-09 12:35:48 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-09 [skip ci] |
+| 2026-09-09 12:17:14 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-09 [skip ci] |
+| 2026-09-09 10:20:57 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-09 [skip ci] |
+| 2026-09-09 09:55:19 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-09T09:55Z [skip ci] |
+| 2026-09-08 12:43:29 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-03 05:04 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-12 14:52 UTC.*
