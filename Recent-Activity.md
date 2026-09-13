@@ -6,6 +6,17 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-13 15:41:15 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T15-40-57Z.json [skip ci] |
+| 2026-09-13 15:41:10 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 15:40:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-13 15:20:25 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 15:18:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 15:18:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T15-18-08Z.json [skip ci] |
+| 2026-09-13 11:17:48 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (793 commits) (#660) |
+| 2026-09-13 14:22:16 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 14:19:41 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 14:19:38 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T14-19-22Z.json [skip ci] |
+| 2026-09-13 10:19:03 -0400 | Stephane Pareilleux | fix(ci): stop SIGPIPE killing the Demerzel submodule update before its PR (#658) |
 | 2026-09-13 13:12:07 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-09-13 12:58:38 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-13 [skip ci] |
 | 2026-09-13 12:40:40 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-13 [skip ci] |
@@ -15,17 +26,6 @@
 | 2026-09-12 11:49:30 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-12 [skip ci] |
 | 2026-09-12 11:34:21 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-12 [skip ci] |
 | 2026-09-12 09:45:14 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-12 [skip ci] |
-| 2026-09-11 18:39:57 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-11T18:39Z [skip ci] |
-| 2026-09-11 12:42:20 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-11 12:28:31 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-11 [skip ci] |
-| 2026-09-11 12:09:33 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-11 [skip ci] |
-| 2026-09-11 10:10:40 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-11 [skip ci] |
-| 2026-09-10 14:31:42 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-10T14:31Z [skip ci] |
-| 2026-09-10 12:47:42 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-10 12:32:06 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-10 [skip ci] |
-| 2026-09-10 12:11:05 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-10 [skip ci] |
-| 2026-09-10 10:13:21 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-10 [skip ci] |
-| 2026-09-09 12:49:53 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 14:19 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 15:42 UTC.*
