@@ -6,6 +6,19 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-13 16:42:12 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 16:40:02 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T16-39-44Z.json [skip ci] |
+| 2026-09-13 16:39:59 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 16:39:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-13 16:28:53 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-13T16:28Z [skip ci] |
+| 2026-09-13 16:23:34 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 16:21:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 16:21:27 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T16-21-11Z.json [skip ci] |
+| 2026-09-13 16:20:52 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-09-13 15:59:22 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 15:57:07 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T15-56-50Z.json [skip ci] |
+| 2026-09-13 15:57:05 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
+| 2026-09-13 15:56:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-13 15:43:43 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-13 [skip ci] |
 | 2026-09-13 15:43:21 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T15-43-04Z.json [skip ci] |
 | 2026-09-13 15:43:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
@@ -13,19 +26,6 @@
 | 2026-09-13 15:41:15 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T15-40-57Z.json [skip ci] |
 | 2026-09-13 15:41:10 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
 | 2026-09-13 15:40:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-13 15:20:25 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-13 [skip ci] |
-| 2026-09-13 15:18:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
-| 2026-09-13 15:18:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T15-18-08Z.json [skip ci] |
-| 2026-09-13 11:17:48 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (793 commits) (#660) |
-| 2026-09-13 14:22:16 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-13 [skip ci] |
-| 2026-09-13 14:19:41 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
-| 2026-09-13 14:19:38 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-13T14-19-22Z.json [skip ci] |
-| 2026-09-13 10:19:03 -0400 | Stephane Pareilleux | fix(ci): stop SIGPIPE killing the Demerzel submodule update before its PR (#658) |
-| 2026-09-13 13:12:07 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-13 12:58:38 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-13 [skip ci] |
-| 2026-09-13 12:40:40 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-13 [skip ci] |
-| 2026-09-13 10:46:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-13 [skip ci] |
-| 2026-09-12 19:28:49 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-12T19:28Z [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 15:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 17:16 UTC.*
