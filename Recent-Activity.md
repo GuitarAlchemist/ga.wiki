@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-19 12:21:56 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-19 12:10:23 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-19 [skip ci] |
-| 2026-09-19 11:53:37 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-19 [skip ci] |
-| 2026-09-19 09:54:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-19 [skip ci] |
-| 2026-09-19 01:18:12 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-19T01:18Z [skip ci] |
-| 2026-09-18 15:56:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-18 [skip ci] |
-| 2026-09-18 15:55:03 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-18T15-54-32Z.json [skip ci] |
-| 2026-09-18 15:54:50 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-18 [skip ci] |
-| 2026-09-18 15:54:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-18 13:04:23 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-18 [skip ci] |
-| 2026-09-18 13:02:37 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-18T13-02-21Z.json [skip ci] |
-| 2026-09-18 13:02:07 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-18 [skip ci] |
-| 2026-09-18 13:01:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-18 12:48:59 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-18 12:31:47 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-18 [skip ci] |
-| 2026-09-18 12:11:11 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-18 [skip ci] |
-| 2026-09-18 10:13:04 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-18 [skip ci] |
-| 2026-09-18 00:29:45 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-18T00:29Z [skip ci] |
-| 2026-09-17 23:40:05 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-17 [skip ci] |
-| 2026-09-17 23:37:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-17T23-37-35Z.json [skip ci] |
+| 2026-09-20 12:57:17 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-20 12:46:17 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-20 [skip ci] |
+| 2026-09-20 12:12:54 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-20 [skip ci] |
+| 2026-09-20 10:15:55 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-20 [skip ci] |
+| 2026-09-20 05:19:48 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-20 [skip ci] |
+| 2026-09-20 05:17:54 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-20T05-17-37Z.json [skip ci] |
+| 2026-09-20 05:17:49 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-20 [skip ci] |
+| 2026-09-20 01:17:14 -0400 | Stephane Pareilleux | perf/fix: GA findings from the csharp-advanced course (#687) |
+| 2026-09-20 04:52:50 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-20 [skip ci] |
+| 2026-09-20 04:50:35 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-20 [skip ci] |
+| 2026-09-20 04:50:30 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-20T04-50-14Z.json [skip ci] |
+| 2026-09-20 00:49:55 -0400 | Stephane Pareilleux | chore: stop tracking 29 generated files (tsbuildinfo, playwright-report, test-results) (#698) |
+| 2026-09-20 01:19:13 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-20T01:19Z [skip ci] |
+| 2026-09-19 23:40:06 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-19 [skip ci] |
+| 2026-09-19 23:37:45 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-19T23-37-28Z.json [skip ci] |
+| 2026-09-19 23:37:40 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-19 [skip ci] |
+| 2026-09-19 19:37:04 -0400 | Stephane Pareilleux | fix(tests): the WebSocket connection test waits for the connection (#699) |
+| 2026-09-19 15:28:49 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-19 [skip ci] |
+| 2026-09-19 15:26:32 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-19T15-26-14Z.json [skip ci] |
+| 2026-09-19 15:26:28 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-19 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-19 14:12 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-20 13:28 UTC.*
