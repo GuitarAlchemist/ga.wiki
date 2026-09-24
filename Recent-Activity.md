@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-23 12:42:29 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-23 [skip ci] |
-| 2026-09-23 11:52:16 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-23T11:52Z [skip ci] |
-| 2026-09-23 10:26:29 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-23 [skip ci] |
-| 2026-09-22 20:58:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 20:56:20 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 20:56:14 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-22T20-55-58Z.json [skip ci] |
-| 2026-09-22 20:55:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-22 16:24:08 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 16:21:36 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-22T16-21-18Z.json [skip ci] |
-| 2026-09-22 16:21:35 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 16:20:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-22 13:13:58 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-22 13:04:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 13:02:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 13:02:10 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-22T13-01-53Z.json [skip ci] |
-| 2026-09-22 13:01:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-22 12:57:42 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 12:31:43 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 10:32:07 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-22 [skip ci] |
-| 2026-09-22 10:07:07 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-22T10:07Z [skip ci] |
+| 2026-09-24 12:40:37 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 10:43:03 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 10:41:06 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 05:05:00 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-24T05:05Z [skip ci] |
+| 2026-09-24 03:46:19 +0000 | github-actions[bot] | chore(e2e): dashboard playwright snapshot 2026-09-24T03-46-19Z [skip ci] |
+| 2026-09-24 03:34:42 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 03:33:41 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 03:33:38 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-24T03-33-21Z.json [skip ci] |
+| 2026-09-23 23:33:02 -0400 | Stephane Pareilleux | fix: course findings round 3 (offline chatbot, mirrored VexTab, chord filter, MCP schema, GA.Core perf) (#688) |
+| 2026-09-24 03:06:14 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 03:05:13 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-24T03-04-55Z.json [skip ci] |
+| 2026-09-24 03:05:09 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
+| 2026-09-23 23:04:35 -0400 | Stephane Pareilleux | fix: GA bugs found by the music-theory-ga and ga-ai courses (lot 1) (#686) |
+| 2026-09-24 02:52:34 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 02:51:27 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 02:51:24 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-24T02-51-08Z.json [skip ci] |
+| 2026-09-23 22:50:43 -0400 | Stephane Pareilleux | feat(atonal): phase-aligned similarity — distinguish the Z-pairs and chirality ICV cannot (#579) |
+| 2026-09-24 00:50:44 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-24 [skip ci] |
+| 2026-09-24 00:50:24 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-24T00-49-52Z.json [skip ci] |
+| 2026-09-24 00:50:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-23 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-24 13:01 UTC.*
