@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-24 12:40:37 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 10:43:03 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 10:41:06 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 05:05:00 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-24T05:05Z [skip ci] |
-| 2026-09-24 03:46:19 +0000 | github-actions[bot] | chore(e2e): dashboard playwright snapshot 2026-09-24T03-46-19Z [skip ci] |
-| 2026-09-24 03:34:42 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 03:33:41 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 03:33:38 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-24T03-33-21Z.json [skip ci] |
-| 2026-09-23 23:33:02 -0400 | Stephane Pareilleux | fix: course findings round 3 (offline chatbot, mirrored VexTab, chord filter, MCP schema, GA.Core perf) (#688) |
-| 2026-09-24 03:06:14 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 03:05:13 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-24T03-04-55Z.json [skip ci] |
-| 2026-09-24 03:05:09 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
-| 2026-09-23 23:04:35 -0400 | Stephane Pareilleux | fix: GA bugs found by the music-theory-ga and ga-ai courses (lot 1) (#686) |
-| 2026-09-24 02:52:34 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 02:51:27 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 02:51:24 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-24T02-51-08Z.json [skip ci] |
-| 2026-09-23 22:50:43 -0400 | Stephane Pareilleux | feat(atonal): phase-aligned similarity — distinguish the Z-pairs and chirality ICV cannot (#579) |
-| 2026-09-24 00:50:44 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-24 [skip ci] |
-| 2026-09-24 00:50:24 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-24T00-49-52Z.json [skip ci] |
-| 2026-09-24 00:50:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-24 [skip ci] |
+| 2026-09-25 12:42:21 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 10:46:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 10:44:28 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 07:59:13 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-25T07:59Z [skip ci] |
+| 2026-09-25 04:38:00 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 04:35:35 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 04:35:04 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-25T04-34-43Z.json [skip ci] |
+| 2026-09-25 00:34:22 -0400 | Stephane Pareilleux | Merge pull request #737 from GuitarAlchemist/fix/ai-copilot-crash |
+| 2026-09-25 04:28:08 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 04:26:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 04:26:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-25T04-26-32Z.json [skip ci] |
+| 2026-09-25 00:26:14 -0400 | Stephane Pareilleux | Merge pull request #736 from GuitarAlchemist/fix/vextab-course-findings |
+| 2026-09-25 04:06:55 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 04:05:44 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 04:05:42 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-25T04-05-26Z.json [skip ci] |
+| 2026-09-25 00:05:08 -0400 | Stephane Pareilleux | Merge pull request #735 from GuitarAlchemist/fix/caged-string-order |
+| 2026-09-25 00:04:27 -0400 | Stephane Pareilleux | fix(ga-client): /ai-copilot mounts again |
+| 2026-09-25 03:57:44 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 03:57:00 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-25T03-56-41Z.json [skip ci] |
+| 2026-09-25 03:56:53 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-24 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-25 13:01 UTC.*
