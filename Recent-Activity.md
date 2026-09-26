@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-26 12:49:41 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-26 12:34:48 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-26 [skip ci] |
+| 2026-09-26 12:10:45 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-26 [skip ci] |
+| 2026-09-26 10:28:45 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-26 [skip ci] |
+| 2026-09-26 10:27:10 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-26 [skip ci] |
+| 2026-09-26 01:43:02 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-26T01:43Z [skip ci] |
+| 2026-09-26 01:30:32 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-26 [skip ci] |
+| 2026-09-26 01:29:22 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-26T01-29-04Z.json [skip ci] |
+| 2026-09-26 01:29:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-26 [skip ci] |
+| 2026-09-25 21:28:44 -0400 | Stephane Pareilleux | Merge pull request #727 from GuitarAlchemist/fix/claude-review-classifier-pin |
+| 2026-09-26 01:19:48 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-26 [skip ci] |
+| 2026-09-26 01:19:24 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-26 [skip ci] |
+| 2026-09-26 01:18:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-26T01-18-35Z.json [skip ci] |
+| 2026-09-25 21:18:12 -0400 | Stephane Pareilleux | Merge pull request #728 from GuitarAlchemist/feat/ix-pipeline-editor |
+| 2026-09-25 18:03:37 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-pipeline-editor |
+| 2026-09-25 10:21:47 -0400 | Stephane Pareilleux | fix(pipeline-editor): drop stale run output on edit; sx on the route wrapper |
+| 2026-09-25 13:26:26 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-25 13:07:41 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-25 [skip ci] |
 | 2026-09-25 12:42:21 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 10:46:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 10:44:28 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 07:59:13 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-25T07:59Z [skip ci] |
-| 2026-09-25 04:38:00 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 04:35:35 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 04:35:04 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-25T04-34-43Z.json [skip ci] |
-| 2026-09-25 00:34:22 -0400 | Stephane Pareilleux | Merge pull request #737 from GuitarAlchemist/fix/ai-copilot-crash |
-| 2026-09-25 04:28:08 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 04:26:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 04:26:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-25T04-26-32Z.json [skip ci] |
-| 2026-09-25 00:26:14 -0400 | Stephane Pareilleux | Merge pull request #736 from GuitarAlchemist/fix/vextab-course-findings |
-| 2026-09-25 04:06:55 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 04:05:44 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 04:05:42 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-25T04-05-26Z.json [skip ci] |
-| 2026-09-25 00:05:08 -0400 | Stephane Pareilleux | Merge pull request #735 from GuitarAlchemist/fix/caged-string-order |
-| 2026-09-25 00:04:27 -0400 | Stephane Pareilleux | fix(ga-client): /ai-copilot mounts again |
-| 2026-09-25 03:57:44 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 03:57:00 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-25T03-56-41Z.json [skip ci] |
-| 2026-09-25 03:56:53 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-25 [skip ci] |
+| 2026-09-25 08:07:02 -0400 | Stephane Pareilleux | fix(pipeline-editor): address Codex review — MUI sx, stale validation, keyboard delete |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-25 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-26 15:29 UTC.*
