@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-26 12:49:41 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-26 12:34:48 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-26 [skip ci] |
-| 2026-09-26 12:10:45 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-26 [skip ci] |
-| 2026-09-26 10:28:45 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-26 [skip ci] |
-| 2026-09-26 10:27:10 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-26 [skip ci] |
-| 2026-09-26 01:43:02 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-26T01:43Z [skip ci] |
-| 2026-09-26 01:30:32 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-26 [skip ci] |
-| 2026-09-26 01:29:22 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-26T01-29-04Z.json [skip ci] |
-| 2026-09-26 01:29:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-26 [skip ci] |
-| 2026-09-25 21:28:44 -0400 | Stephane Pareilleux | Merge pull request #727 from GuitarAlchemist/fix/claude-review-classifier-pin |
-| 2026-09-26 01:19:48 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-26 [skip ci] |
-| 2026-09-26 01:19:24 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-26 [skip ci] |
-| 2026-09-26 01:18:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-26T01-18-35Z.json [skip ci] |
-| 2026-09-25 21:18:12 -0400 | Stephane Pareilleux | Merge pull request #728 from GuitarAlchemist/feat/ix-pipeline-editor |
-| 2026-09-25 18:03:37 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-pipeline-editor |
-| 2026-09-25 10:21:47 -0400 | Stephane Pareilleux | fix(pipeline-editor): drop stale run output on edit; sx on the route wrapper |
-| 2026-09-25 13:26:26 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-25 13:07:41 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 12:42:21 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-25 [skip ci] |
-| 2026-09-25 08:07:02 -0400 | Stephane Pareilleux | fix(pipeline-editor): address Codex review — MUI sx, stale validation, keyboard delete |
+| 2026-09-27 13:42:03 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-27 13:25:44 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-27 [skip ci] |
+| 2026-09-27 12:55:22 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-27 [skip ci] |
+| 2026-09-27 10:59:52 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-27 [skip ci] |
+| 2026-09-27 10:58:27 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-27 [skip ci] |
+| 2026-09-27 08:22:25 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-27T08:22Z [skip ci] |
+| 2026-09-27 02:52:08 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-27 [skip ci] |
+| 2026-09-27 02:51:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-27 [skip ci] |
+| 2026-09-27 02:51:20 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-27T02-51-04Z.json [skip ci] |
+| 2026-09-26 22:50:42 -0400 | Stephane Pareilleux | Merge pull request #740 from GuitarAlchemist/feat/pipeline-editor-os-theme |
+| 2026-09-26 22:00:11 -0400 | Stephane Pareilleux | fix(theme): generate the dark palette from DESIGN.md |
+| 2026-09-26 15:40:55 -0400 | Stephane Pareilleux | feat(pipeline-editor): Jev as a shadow advisor on agent proposals |
+| 2026-09-26 14:58:51 -0400 | Stephane Pareilleux | feat(pipeline-editor): agents propose pipelines, the user accepts them |
+| 2026-09-26 14:18:36 -0400 | Stephane Pareilleux | feat(pipeline-editor): Petri net tab analysed by ix_petri_analyze |
+| 2026-09-26 13:45:55 -0400 | Stephane Pareilleux | feat(pipeline-editor): sections and bundled edges instead of a flat graph |
+| 2026-09-26 13:10:46 -0400 | Stephane Pareilleux | feat(pipeline-editor): GA example pipeline, import/export, layered layout |
+| 2026-09-26 12:42:45 -0400 | Stephane Pareilleux | fix(pipeline-editor): check argument types; one status for the header |
+| 2026-09-26 16:42:18 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-26 [skip ci] |
+| 2026-09-26 16:41:27 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-26T16-41-10Z.json [skip ci] |
+| 2026-09-26 16:41:22 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-26 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-26 15:29 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-27 14:01 UTC.*
