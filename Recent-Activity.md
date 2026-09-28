@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-27 13:42:03 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-27 13:25:44 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-27 [skip ci] |
-| 2026-09-27 12:55:22 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-27 [skip ci] |
-| 2026-09-27 10:59:52 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-27 [skip ci] |
-| 2026-09-27 10:58:27 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-27 [skip ci] |
-| 2026-09-27 08:22:25 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-27T08:22Z [skip ci] |
-| 2026-09-27 02:52:08 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-27 [skip ci] |
-| 2026-09-27 02:51:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-27 [skip ci] |
-| 2026-09-27 02:51:20 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-27T02-51-04Z.json [skip ci] |
-| 2026-09-26 22:50:42 -0400 | Stephane Pareilleux | Merge pull request #740 from GuitarAlchemist/feat/pipeline-editor-os-theme |
-| 2026-09-26 22:00:11 -0400 | Stephane Pareilleux | fix(theme): generate the dark palette from DESIGN.md |
-| 2026-09-26 15:40:55 -0400 | Stephane Pareilleux | feat(pipeline-editor): Jev as a shadow advisor on agent proposals |
-| 2026-09-26 14:58:51 -0400 | Stephane Pareilleux | feat(pipeline-editor): agents propose pipelines, the user accepts them |
-| 2026-09-26 14:18:36 -0400 | Stephane Pareilleux | feat(pipeline-editor): Petri net tab analysed by ix_petri_analyze |
-| 2026-09-26 13:45:55 -0400 | Stephane Pareilleux | feat(pipeline-editor): sections and bundled edges instead of a flat graph |
-| 2026-09-26 13:10:46 -0400 | Stephane Pareilleux | feat(pipeline-editor): GA example pipeline, import/export, layered layout |
-| 2026-09-26 12:42:45 -0400 | Stephane Pareilleux | fix(pipeline-editor): check argument types; one status for the header |
-| 2026-09-26 16:42:18 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-26 [skip ci] |
-| 2026-09-26 16:41:27 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-26T16-41-10Z.json [skip ci] |
-| 2026-09-26 16:41:22 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-26 [skip ci] |
+| 2026-09-28 12:18:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 12:13:35 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 07:05:04 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-28T07:05Z [skip ci] |
+| 2026-09-28 04:47:06 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 04:45:55 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 04:45:45 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T04-45-40Z.json [skip ci] |
+| 2026-09-28 00:45:22 -0400 | Stephane Pareilleux | ops(chatbot): real-embedding readiness, clean deploy with durable start, unelevated Ollama (#748) |
+| 2026-09-28 04:42:54 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 04:42:37 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T04-42-28Z.json [skip ci] |
+| 2026-09-28 04:42:20 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 00:42:08 -0400 | Stephane Pareilleux | Merge pull request #743 from GuitarAlchemist/test/chatbot-arpeggio-tracer |
+| 2026-09-28 04:42:05 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T04-41-58Z.json [skip ci] |
+| 2026-09-28 00:41:39 -0400 | Stephane Pareilleux | Merge pull request #742 from GuitarAlchemist/docs/wayfinder-20260925 |
+| 2026-09-28 04:05:46 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 04:04:47 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 04:04:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T04-04-31Z.json [skip ci] |
+| 2026-09-28 00:04:12 -0400 | Stephane Pareilleux | Merge pull request #741 from GuitarAlchemist/fix/petri-dead-marking-outcome |
+| 2026-09-27 23:42:00 -0400 | Stephane Pareilleux | fix(pipeline-editor): refuse a malformed final marking in PNML |
+| 2026-09-27 23:02:49 -0400 | Stephane Pareilleux | docs(research): link tracer findings to issues #744-#747 |
+| 2026-09-27 22:41:38 -0400 | Stephane Pareilleux | docs(research): link the source revision and avoid a duplicate corpus entry |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 03:45 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-28 13:00 UTC.*
