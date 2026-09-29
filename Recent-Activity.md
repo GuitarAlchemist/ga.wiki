@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-28 12:18:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 12:13:35 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 07:05:04 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-28T07:05Z [skip ci] |
-| 2026-09-28 04:47:06 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 04:45:55 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 04:45:45 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T04-45-40Z.json [skip ci] |
-| 2026-09-28 00:45:22 -0400 | Stephane Pareilleux | ops(chatbot): real-embedding readiness, clean deploy with durable start, unelevated Ollama (#748) |
-| 2026-09-28 04:42:54 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 04:42:37 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T04-42-28Z.json [skip ci] |
-| 2026-09-28 04:42:20 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 00:42:08 -0400 | Stephane Pareilleux | Merge pull request #743 from GuitarAlchemist/test/chatbot-arpeggio-tracer |
-| 2026-09-28 04:42:05 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T04-41-58Z.json [skip ci] |
-| 2026-09-28 00:41:39 -0400 | Stephane Pareilleux | Merge pull request #742 from GuitarAlchemist/docs/wayfinder-20260925 |
-| 2026-09-28 04:05:46 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 04:04:47 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 04:04:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T04-04-31Z.json [skip ci] |
-| 2026-09-28 00:04:12 -0400 | Stephane Pareilleux | Merge pull request #741 from GuitarAlchemist/fix/petri-dead-marking-outcome |
-| 2026-09-27 23:42:00 -0400 | Stephane Pareilleux | fix(pipeline-editor): refuse a malformed final marking in PNML |
-| 2026-09-27 23:02:49 -0400 | Stephane Pareilleux | docs(research): link tracer findings to issues #744-#747 |
-| 2026-09-27 22:41:38 -0400 | Stephane Pareilleux | docs(research): link the source revision and avoid a duplicate corpus entry |
+| 2026-09-29 11:46:20 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
+| 2026-09-29 11:43:51 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-29 [skip ci] |
+| 2026-09-29 08:44:31 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-29T08:44Z [skip ci] |
+| 2026-09-29 03:17:41 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-29 [skip ci] |
+| 2026-09-29 03:16:39 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
+| 2026-09-29 03:16:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-29T03-16-19Z.json [skip ci] |
+| 2026-09-28 23:15:58 -0400 | Stephane Pareilleux | Merge pull request #755 from GuitarAlchemist/fix/745-interjection-separators |
+| 2026-09-28 21:40:17 -0400 | Stephane Pareilleux | fix(chat): accept colon, semicolon and dash after an opening interjection (#745) |
+| 2026-09-28 23:34:04 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 23:33:27 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T23-33-21Z.json [skip ci] |
+| 2026-09-28 23:32:59 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 19:32:25 -0400 | Stephane Pareilleux | Merge pull request #749 from GuitarAlchemist/fix/745-invalid-chord-decline |
+| 2026-09-28 18:05:28 -0400 | Stephane Pareilleux | fix(chat): leave Roman-numeral chords out of the invalid-chord decline (#745) |
+| 2026-09-28 20:24:01 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 20:23:10 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 20:22:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T20-22-47Z.json [skip ci] |
+| 2026-09-28 16:22:28 -0400 | Stephane Pareilleux | Merge pull request #753 from GuitarAlchemist/fix/petri-analysing-stuck-after-import |
+| 2026-09-28 20:16:45 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W40 [skip ci] |
+| 2026-09-28 20:15:25 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
+| 2026-09-28 20:14:28 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-29 13:00 UTC.*
