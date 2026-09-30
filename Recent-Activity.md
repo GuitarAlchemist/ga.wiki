@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-29 11:46:20 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
-| 2026-09-29 11:43:51 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-29 [skip ci] |
-| 2026-09-29 08:44:31 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-29T08:44Z [skip ci] |
-| 2026-09-29 03:17:41 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-29 [skip ci] |
-| 2026-09-29 03:16:39 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
-| 2026-09-29 03:16:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-29T03-16-19Z.json [skip ci] |
-| 2026-09-28 23:15:58 -0400 | Stephane Pareilleux | Merge pull request #755 from GuitarAlchemist/fix/745-interjection-separators |
-| 2026-09-28 21:40:17 -0400 | Stephane Pareilleux | fix(chat): accept colon, semicolon and dash after an opening interjection (#745) |
-| 2026-09-28 23:34:04 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 23:33:27 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T23-33-21Z.json [skip ci] |
-| 2026-09-28 23:32:59 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 19:32:25 -0400 | Stephane Pareilleux | Merge pull request #749 from GuitarAlchemist/fix/745-invalid-chord-decline |
-| 2026-09-28 18:05:28 -0400 | Stephane Pareilleux | fix(chat): leave Roman-numeral chords out of the invalid-chord decline (#745) |
-| 2026-09-28 20:24:01 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 20:23:10 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 20:22:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-28T20-22-47Z.json [skip ci] |
-| 2026-09-28 16:22:28 -0400 | Stephane Pareilleux | Merge pull request #753 from GuitarAlchemist/fix/petri-analysing-stuck-after-import |
-| 2026-09-28 20:16:45 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W40 [skip ci] |
-| 2026-09-28 20:15:25 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-28 [skip ci] |
-| 2026-09-28 20:14:28 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-28 [skip ci] |
+| 2026-09-30 14:45:38 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-09-30 14:27:09 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-30 [skip ci] |
+| 2026-09-30 13:57:15 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-30T13:57Z [skip ci] |
+| 2026-09-30 13:33:31 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-30 [skip ci] |
+| 2026-09-30 11:32:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-30 [skip ci] |
+| 2026-09-30 11:30:46 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-30 [skip ci] |
+| 2026-09-30 03:05:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-30 [skip ci] |
+| 2026-09-30 03:05:01 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-30 [skip ci] |
+| 2026-09-30 03:04:36 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-30T03-04-32Z.json [skip ci] |
+| 2026-09-29 23:04:12 -0400 | Stephane Pareilleux | Merge pull request #762 from GuitarAlchemist/fix/745-key-of-case-insensitive |
+| 2026-09-29 23:14:41 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-29 [skip ci] |
+| 2026-09-29 19:14:17 -0400 | Stephane Pareilleux | fix(chat): match "Key of" regardless of case in the key-name check (#745) |
+| 2026-09-29 23:13:45 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
+| 2026-09-29 23:13:29 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-29T23-13-23Z.json [skip ci] |
+| 2026-09-29 19:13:05 -0400 | Stephane Pareilleux | Merge pull request #761 from GuitarAlchemist/fix/745-key-name-not-chord |
+| 2026-09-29 18:41:36 -0400 | Stephane Pareilleux | fix(chat): do not count a key name as a valid chord in the decline check (#745) |
+| 2026-09-29 22:38:54 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-29 [skip ci] |
+| 2026-09-29 22:37:25 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
+| 2026-09-29 22:37:18 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-29T22-37-12Z.json [skip ci] |
+| 2026-09-29 18:36:48 -0400 | Stephane Pareilleux | Merge pull request #756 from GuitarAlchemist/fix/745-guard-order-and-hooks |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-29 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-30 15:01 UTC.*
