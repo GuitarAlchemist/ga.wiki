@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-01 12:01:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-01 [skip ci] |
+| 2026-10-01 11:59:06 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-01 [skip ci] |
 | 2026-09-30 14:45:38 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-09-30 14:27:09 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-30 [skip ci] |
 | 2026-09-30 13:57:15 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-30T13:57Z [skip ci] |
@@ -24,8 +26,6 @@
 | 2026-09-29 18:41:36 -0400 | Stephane Pareilleux | fix(chat): do not count a key name as a valid chord in the decline check (#745) |
 | 2026-09-29 22:38:54 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-29 [skip ci] |
 | 2026-09-29 22:37:25 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
-| 2026-09-29 22:37:18 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-29T22-37-12Z.json [skip ci] |
-| 2026-09-29 18:36:48 -0400 | Stephane Pareilleux | Merge pull request #756 from GuitarAlchemist/fix/745-guard-order-and-hooks |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-30 15:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-01 13:00 UTC.*
