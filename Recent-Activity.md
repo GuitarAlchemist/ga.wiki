@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 14:35:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-10-02 14:20:04 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-02 [skip ci] |
+| 2026-10-02 13:47:49 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-02 [skip ci] |
 | 2026-10-02 11:32:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
 | 2026-10-02 11:30:35 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-02 [skip ci] |
 | 2026-10-02 03:41:36 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-02 [skip ci] |
@@ -23,9 +26,6 @@
 | 2026-10-02 01:47:08 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-02T01-46-51Z.json [skip ci] |
 | 2026-10-02 01:47:05 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
 | 2026-10-01 21:46:30 -0400 | Stephane Pareilleux | Merge pull request #781 from GuitarAlchemist/fix/routing-eval-harness-prod-config |
-| 2026-10-01 18:37:26 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/routing-eval-harness-prod-config |
-| 2026-10-01 19:38:35 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-01T19:38Z [skip ci] |
-| 2026-10-01 12:53:52 -0400 | Stephane Pareilleux | fix(eval): follow production's global embedder when routing has no override |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-02 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-02 20:05 UTC.*
