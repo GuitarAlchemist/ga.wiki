@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-10-01 12:01:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-01 [skip ci] |
-| 2026-10-01 11:59:06 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-01 [skip ci] |
-| 2026-09-30 14:45:38 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-09-30 14:27:09 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-09-30 [skip ci] |
-| 2026-09-30 13:57:15 +0000 | github-actions[bot] | chore(presence): snapshot 2026-09-30T13:57Z [skip ci] |
-| 2026-09-30 13:33:31 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-09-30 [skip ci] |
-| 2026-09-30 11:32:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-30 [skip ci] |
-| 2026-09-30 11:30:46 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-09-30 [skip ci] |
-| 2026-09-30 03:05:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-30 [skip ci] |
-| 2026-09-30 03:05:01 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-30 [skip ci] |
-| 2026-09-30 03:04:36 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-30T03-04-32Z.json [skip ci] |
-| 2026-09-29 23:04:12 -0400 | Stephane Pareilleux | Merge pull request #762 from GuitarAlchemist/fix/745-key-of-case-insensitive |
-| 2026-09-29 23:14:41 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-29 [skip ci] |
-| 2026-09-29 19:14:17 -0400 | Stephane Pareilleux | fix(chat): match "Key of" regardless of case in the key-name check (#745) |
-| 2026-09-29 23:13:45 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
-| 2026-09-29 23:13:29 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-09-29T23-13-23Z.json [skip ci] |
-| 2026-09-29 19:13:05 -0400 | Stephane Pareilleux | Merge pull request #761 from GuitarAlchemist/fix/745-key-name-not-chord |
-| 2026-09-29 18:41:36 -0400 | Stephane Pareilleux | fix(chat): do not count a key name as a valid chord in the decline check (#745) |
-| 2026-09-29 22:38:54 +0000 | github-actions[bot] | chore(quality): snapshot 2026-09-29 [skip ci] |
-| 2026-09-29 22:37:25 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-09-29 [skip ci] |
+| 2026-10-02 11:32:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
+| 2026-10-02 11:30:35 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-02 [skip ci] |
+| 2026-10-02 03:41:36 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-02 [skip ci] |
+| 2026-10-02 03:40:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
+| 2026-10-02 03:40:19 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-02T03-40-07Z.json [skip ci] |
+| 2026-10-01 23:39:37 -0400 | Stephane Pareilleux | Merge pull request #790 from GuitarAlchemist/ops/chatbot-local-env |
+| 2026-10-01 22:54:48 -0400 | Stephane Pareilleux | ops(chatbot): let the launcher call an operator-owned .deploy\local-env.cmd |
+| 2026-10-02 02:21:59 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-02 [skip ci] |
+| 2026-10-02 02:20:36 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
+| 2026-10-02 02:20:28 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-02T02-20-16Z.json [skip ci] |
+| 2026-10-01 22:19:53 -0400 | Stephane Pareilleux | Merge pull request #786 from GuitarAlchemist/feat/router-jev-shadow |
+| 2026-10-01 21:55:54 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/router-jev-shadow |
+| 2026-10-01 21:54:06 -0400 | Stephane Pareilleux | fix(routing): Jev shadow charges output tokens, skips warmup, asks over scored intents |
+| 2026-10-02 01:48:29 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-02 [skip ci] |
+| 2026-10-02 01:47:08 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-02T01-46-51Z.json [skip ci] |
+| 2026-10-02 01:47:05 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
+| 2026-10-01 21:46:30 -0400 | Stephane Pareilleux | Merge pull request #781 from GuitarAlchemist/fix/routing-eval-harness-prod-config |
+| 2026-10-01 18:37:26 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/routing-eval-harness-prod-config |
+| 2026-10-01 19:38:35 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-01T19:38Z [skip ci] |
+| 2026-10-01 12:53:52 -0400 | Stephane Pareilleux | fix(eval): follow production's global embedder when routing has no override |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-01 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-02 13:00 UTC.*
