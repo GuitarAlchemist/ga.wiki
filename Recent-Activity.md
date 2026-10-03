@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-03 18:24:25 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-03 [skip ci] |
+| 2026-10-03 18:22:55 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-03 [skip ci] |
+| 2026-10-03 18:22:47 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-03T18-22-40Z.json [skip ci] |
+| 2026-10-03 14:22:19 -0400 | Stephane Pareilleux | Merge pull request #796 from GuitarAlchemist/fix/agent-prompt-offtopic |
+| 2026-10-03 13:26:47 -0400 | Stephane Pareilleux | fix(agents): keep agent names private and decline off-topic requests |
 | 2026-10-03 13:10:32 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-10-03 12:53:26 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-03 [skip ci] |
 | 2026-10-03 12:25:22 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-03 [skip ci] |
@@ -21,11 +26,6 @@
 | 2026-10-02 14:20:04 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-02 [skip ci] |
 | 2026-10-02 13:47:49 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-02 [skip ci] |
 | 2026-10-02 11:32:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 11:30:35 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 03:41:36 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 03:40:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 03:40:19 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-02T03-40-07Z.json [skip ci] |
-| 2026-10-01 23:39:37 -0400 | Stephane Pareilleux | Merge pull request #790 from GuitarAlchemist/ops/chatbot-local-env |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-03 17:54 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-03 20:20 UTC.*
