@@ -6,6 +6,17 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-03 13:10:32 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-10-03 12:53:26 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-03 [skip ci] |
+| 2026-10-03 12:25:22 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-03 [skip ci] |
+| 2026-10-03 10:47:09 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-03 [skip ci] |
+| 2026-10-03 10:46:34 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-03 [skip ci] |
+| 2026-10-03 01:10:59 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-03 [skip ci] |
+| 2026-10-03 01:10:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-03T01-10-07Z.json [skip ci] |
+| 2026-10-03 01:09:55 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-03 [skip ci] |
+| 2026-10-02 21:09:13 -0400 | Stephane Pareilleux | Merge pull request #794 from GuitarAlchemist/feat/chatbot-traffic-source |
+| 2026-10-02 23:05:46 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-02T23:05Z [skip ci] |
+| 2026-10-02 18:08:41 -0400 | Stephane Pareilleux | feat(chatbot): tag routing telemetry with the page's ?ref= traffic source |
 | 2026-10-02 14:35:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-10-02 14:20:04 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-02 [skip ci] |
 | 2026-10-02 13:47:49 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-02 [skip ci] |
@@ -15,17 +26,6 @@
 | 2026-10-02 03:40:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
 | 2026-10-02 03:40:19 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-02T03-40-07Z.json [skip ci] |
 | 2026-10-01 23:39:37 -0400 | Stephane Pareilleux | Merge pull request #790 from GuitarAlchemist/ops/chatbot-local-env |
-| 2026-10-01 22:54:48 -0400 | Stephane Pareilleux | ops(chatbot): let the launcher call an operator-owned .deploy\local-env.cmd |
-| 2026-10-02 02:21:59 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 02:20:36 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 02:20:28 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-02T02-20-16Z.json [skip ci] |
-| 2026-10-01 22:19:53 -0400 | Stephane Pareilleux | Merge pull request #786 from GuitarAlchemist/feat/router-jev-shadow |
-| 2026-10-01 21:55:54 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/router-jev-shadow |
-| 2026-10-01 21:54:06 -0400 | Stephane Pareilleux | fix(routing): Jev shadow charges output tokens, skips warmup, asks over scored intents |
-| 2026-10-02 01:48:29 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 01:47:08 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-02T01-46-51Z.json [skip ci] |
-| 2026-10-02 01:47:05 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
-| 2026-10-01 21:46:30 -0400 | Stephane Pareilleux | Merge pull request #781 from GuitarAlchemist/fix/routing-eval-harness-prod-config |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-02 22:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-03 14:54 UTC.*
