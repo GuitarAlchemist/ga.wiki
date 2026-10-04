@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-04 13:49:40 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-10-04 13:34:52 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-04 [skip ci] |
+| 2026-10-04 13:07:37 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-04 [skip ci] |
+| 2026-10-04 11:29:32 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-04 [skip ci] |
+| 2026-10-04 11:27:46 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-04 [skip ci] |
+| 2026-10-04 03:43:09 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-04 [skip ci] |
+| 2026-10-04 03:40:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-04 [skip ci] |
+| 2026-10-04 03:40:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-04T03-40-07Z.json [skip ci] |
+| 2026-10-03 23:39:47 -0400 | Stephane Pareilleux | Merge pull request #805 from GuitarAlchemist/fix/harmony-concept-answers |
+| 2026-10-04 03:39:23 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-04 [skip ci] |
+| 2026-10-04 03:39:02 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-04T03-38-52Z.json [skip ci] |
+| 2026-10-04 03:38:39 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-04 [skip ci] |
+| 2026-10-04 03:38:35 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-04T03-38-18Z.json [skip ci] |
+| 2026-10-03 23:38:09 -0400 | Stephane Pareilleux | Merge pull request #803 from GuitarAlchemist/fix/theory-routing-gaps |
+| 2026-10-03 23:38:06 -0400 | Stephane Pareilleux | Merge pull request #801 from GuitarAlchemist/fix/mcp-theory-tools |
+| 2026-10-03 23:38:03 -0400 | Stephane Pareilleux | Merge pull request #800 from GuitarAlchemist/fix/theory-skill-answers |
+| 2026-10-03 23:38:00 -0400 | Stephane Pareilleux | Merge pull request #799 from GuitarAlchemist/fix/chatbot-offtopic-all-paths |
+| 2026-10-03 23:37:57 -0400 | Stephane Pareilleux | Merge pull request #804 from GuitarAlchemist/feat/theory-qa-agent |
 | 2026-10-04 01:44:18 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-04T01:44Z [skip ci] |
-| 2026-10-03 18:24:25 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-03 [skip ci] |
-| 2026-10-03 18:22:55 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-03 [skip ci] |
-| 2026-10-03 18:22:47 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-03T18-22-40Z.json [skip ci] |
-| 2026-10-03 14:22:19 -0400 | Stephane Pareilleux | Merge pull request #796 from GuitarAlchemist/fix/agent-prompt-offtopic |
-| 2026-10-03 13:26:47 -0400 | Stephane Pareilleux | fix(agents): keep agent names private and decline off-topic requests |
-| 2026-10-03 13:10:32 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-10-03 12:53:26 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-03 [skip ci] |
-| 2026-10-03 12:25:22 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-03 [skip ci] |
-| 2026-10-03 10:47:09 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-03 [skip ci] |
-| 2026-10-03 10:46:34 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-03 [skip ci] |
-| 2026-10-03 01:10:59 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-03 [skip ci] |
-| 2026-10-03 01:10:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-03T01-10-07Z.json [skip ci] |
-| 2026-10-03 01:09:55 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-03 [skip ci] |
-| 2026-10-02 21:09:13 -0400 | Stephane Pareilleux | Merge pull request #794 from GuitarAlchemist/feat/chatbot-traffic-source |
-| 2026-10-02 23:05:46 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-02T23:05Z [skip ci] |
-| 2026-10-02 18:08:41 -0400 | Stephane Pareilleux | feat(chatbot): tag routing telemetry with the page's ?ref= traffic source |
-| 2026-10-02 14:35:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-10-02 14:20:04 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 13:47:49 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-02 [skip ci] |
+| 2026-10-03 21:20:17 -0400 | Stephane Pareilleux | fix(theory): name the relative key from the key signature |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-04 03:37 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-04 15:18 UTC.*
