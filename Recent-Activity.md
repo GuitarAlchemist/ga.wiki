@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-04 01:44:18 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-04T01:44Z [skip ci] |
 | 2026-10-03 18:24:25 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-03 [skip ci] |
 | 2026-10-03 18:22:55 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-03 [skip ci] |
 | 2026-10-03 18:22:47 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-03T18-22-40Z.json [skip ci] |
@@ -25,7 +26,6 @@
 | 2026-10-02 14:35:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-10-02 14:20:04 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-02 [skip ci] |
 | 2026-10-02 13:47:49 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-02 [skip ci] |
-| 2026-10-02 11:32:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-02 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-03 20:20 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-04 03:37 UTC.*
