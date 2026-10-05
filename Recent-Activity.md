@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-05 12:57:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-05 [skip ci] |
+| 2026-10-05 12:54:39 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-05 [skip ci] |
+| 2026-10-05 07:13:48 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-05T07:13Z [skip ci] |
 | 2026-10-04 13:49:40 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-10-04 13:34:52 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-04 [skip ci] |
 | 2026-10-04 13:07:37 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-04 [skip ci] |
@@ -23,9 +26,6 @@
 | 2026-10-03 23:38:06 -0400 | Stephane Pareilleux | Merge pull request #801 from GuitarAlchemist/fix/mcp-theory-tools |
 | 2026-10-03 23:38:03 -0400 | Stephane Pareilleux | Merge pull request #800 from GuitarAlchemist/fix/theory-skill-answers |
 | 2026-10-03 23:38:00 -0400 | Stephane Pareilleux | Merge pull request #799 from GuitarAlchemist/fix/chatbot-offtopic-all-paths |
-| 2026-10-03 23:37:57 -0400 | Stephane Pareilleux | Merge pull request #804 from GuitarAlchemist/feat/theory-qa-agent |
-| 2026-10-04 01:44:18 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-04T01:44Z [skip ci] |
-| 2026-10-03 21:20:17 -0400 | Stephane Pareilleux | fix(theory): name the relative key from the key signature |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-04 23:22 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-05 13:02 UTC.*
