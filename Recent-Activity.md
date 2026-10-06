@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-06 12:23:24 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-06 [skip ci] |
+| 2026-10-06 12:22:16 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-06 [skip ci] |
+| 2026-10-06 10:33:57 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-06T10:33Z [skip ci] |
+| 2026-10-05 21:15:34 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W41 [skip ci] |
+| 2026-10-05 16:57:46 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-10-05 16:48:52 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-10-05 [skip ci] |
+| 2026-10-05 16:38:15 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-05 [skip ci] |
+| 2026-10-05 15:51:12 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-05 [skip ci] |
 | 2026-10-05 12:57:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-05 [skip ci] |
 | 2026-10-05 12:54:39 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-05 [skip ci] |
 | 2026-10-05 07:13:48 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-05T07:13Z [skip ci] |
@@ -18,14 +26,6 @@
 | 2026-10-04 03:40:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-04 [skip ci] |
 | 2026-10-04 03:40:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-04T03-40-07Z.json [skip ci] |
 | 2026-10-03 23:39:47 -0400 | Stephane Pareilleux | Merge pull request #805 from GuitarAlchemist/fix/harmony-concept-answers |
-| 2026-10-04 03:39:23 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-04 [skip ci] |
-| 2026-10-04 03:39:02 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-04T03-38-52Z.json [skip ci] |
-| 2026-10-04 03:38:39 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-04 [skip ci] |
-| 2026-10-04 03:38:35 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-04T03-38-18Z.json [skip ci] |
-| 2026-10-03 23:38:09 -0400 | Stephane Pareilleux | Merge pull request #803 from GuitarAlchemist/fix/theory-routing-gaps |
-| 2026-10-03 23:38:06 -0400 | Stephane Pareilleux | Merge pull request #801 from GuitarAlchemist/fix/mcp-theory-tools |
-| 2026-10-03 23:38:03 -0400 | Stephane Pareilleux | Merge pull request #800 from GuitarAlchemist/fix/theory-skill-answers |
-| 2026-10-03 23:38:00 -0400 | Stephane Pareilleux | Merge pull request #799 from GuitarAlchemist/fix/chatbot-offtopic-all-paths |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-05 13:02 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-06 13:00 UTC.*
