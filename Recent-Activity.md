@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-25 13:04:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-10-25 12:52:16 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-25 [skip ci] |
+| 2026-10-25 12:38:50 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-25T12:38Z [skip ci] |
+| 2026-10-25 12:28:32 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-25 [skip ci] |
+| 2026-10-25 10:21:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-25 [skip ci] |
+| 2026-10-25 10:19:02 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-25 [skip ci] |
 | 2026-10-24 12:31:14 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-10-24 12:21:56 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-24 [skip ci] |
 | 2026-10-24 11:56:19 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-24 [skip ci] |
@@ -20,12 +26,6 @@
 | 2026-10-23 13:13:17 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-10-23 12:58:45 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-23 [skip ci] |
 | 2026-10-23 12:32:54 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-23 [skip ci] |
-| 2026-10-23 10:40:56 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-23 [skip ci] |
-| 2026-10-23 10:38:32 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-23 [skip ci] |
-| 2026-10-22 13:56:19 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-22T13:56Z [skip ci] |
-| 2026-10-22 13:37:23 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-10-22 13:20:07 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-22 [skip ci] |
-| 2026-10-22 12:54:15 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-22 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-24 14:31 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-25 14:12 UTC.*
