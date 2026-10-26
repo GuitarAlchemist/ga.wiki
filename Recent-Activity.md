@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-26 11:49:45 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-26 [skip ci] |
+| 2026-10-26 11:45:02 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-26 [skip ci] |
 | 2026-10-25 13:04:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-10-25 12:52:16 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-25 [skip ci] |
 | 2026-10-25 12:38:50 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-25T12:38Z [skip ci] |
@@ -24,8 +26,6 @@
 | 2026-10-23 23:22:03 -0400 | Stephane Pareilleux | fix(prime-radiant): read Streeling departments from learn, where they moved (#842) |
 | 2026-10-23 18:30:40 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-23T18:30Z [skip ci] |
 | 2026-10-23 13:13:17 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-10-23 12:58:45 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-23 [skip ci] |
-| 2026-10-23 12:32:54 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-23 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-25 14:12 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-26 13:00 UTC.*
