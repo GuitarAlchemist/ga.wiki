@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-27 11:14:11 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-27 [skip ci] |
+| 2026-10-27 11:12:04 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-27 [skip ci] |
+| 2026-10-26 19:36:06 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W44 [skip ci] |
+| 2026-10-26 14:59:07 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-10-26 14:51:37 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-10-26 [skip ci] |
+| 2026-10-26 14:41:50 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-26 [skip ci] |
+| 2026-10-26 14:25:26 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-26T14:25Z [skip ci] |
+| 2026-10-26 14:06:21 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-26 [skip ci] |
 | 2026-10-26 11:49:45 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-26 [skip ci] |
 | 2026-10-26 11:45:02 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-26 [skip ci] |
 | 2026-10-25 13:04:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
@@ -18,14 +26,6 @@
 | 2026-10-24 12:21:56 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-10-24 [skip ci] |
 | 2026-10-24 11:56:19 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-10-24 [skip ci] |
 | 2026-10-24 09:58:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-24 [skip ci] |
-| 2026-10-24 09:57:39 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-10-24 [skip ci] |
-| 2026-10-24 07:26:00 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-24T07:26Z [skip ci] |
-| 2026-10-24 03:23:43 +0000 | github-actions[bot] | chore(quality): snapshot 2026-10-24 [skip ci] |
-| 2026-10-24 03:22:46 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-10-24 [skip ci] |
-| 2026-10-24 03:22:28 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-10-24T03-22-26Z.json [skip ci] |
-| 2026-10-23 23:22:03 -0400 | Stephane Pareilleux | fix(prime-radiant): read Streeling departments from learn, where they moved (#842) |
-| 2026-10-23 18:30:40 +0000 | github-actions[bot] | chore(presence): snapshot 2026-10-23T18:30Z [skip ci] |
-| 2026-10-23 13:13:17 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-26 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-27 13:01 UTC.*
