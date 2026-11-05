@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-05 13:41:10 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-05 [skip ci] |
+| 2026-11-05 13:39:59 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-05 [skip ci] |
+| 2026-11-05 11:14:21 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-05T11:14Z [skip ci] |
+| 2026-11-04 16:03:38 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-04 15:52:19 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-04 [skip ci] |
+| 2026-11-04 15:19:04 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-04 [skip ci] |
 | 2026-11-04 13:27:14 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-04 [skip ci] |
 | 2026-11-04 13:25:48 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-04 [skip ci] |
 | 2026-11-04 06:43:40 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-04T06:43Z [skip ci] |
@@ -20,12 +26,6 @@
 | 2026-11-02 18:01:10 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-11-02 17:50:06 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-11-02 [skip ci] |
 | 2026-11-02 17:36:32 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-02 [skip ci] |
-| 2026-11-02 16:58:10 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-02 [skip ci] |
-| 2026-11-02 14:07:46 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-02 [skip ci] |
-| 2026-11-02 14:01:53 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-02 [skip ci] |
-| 2026-11-01 16:51:43 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-01T16:51Z [skip ci] |
-| 2026-11-01 14:51:04 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-01 14:37:56 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-01 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-04 13:37 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-05 13:48 UTC.*
