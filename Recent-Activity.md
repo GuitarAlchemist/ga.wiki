@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-13 13:36:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-13 [skip ci] |
+| 2026-11-13 13:33:41 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-13 [skip ci] |
+| 2026-11-12 16:40:45 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-12 16:27:57 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-12 [skip ci] |
+| 2026-11-12 15:54:42 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-12 [skip ci] |
+| 2026-11-12 14:12:39 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-12 [skip ci] |
+| 2026-11-12 14:09:13 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-12 [skip ci] |
+| 2026-11-12 12:59:06 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-12T12:59Z [skip ci] |
+| 2026-11-11 22:05:28 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-11 [skip ci] |
+| 2026-11-11 22:04:24 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-11T22-04-21Z.json [skip ci] |
+| 2026-11-11 22:04:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-11 [skip ci] |
+| 2026-11-11 17:03:42 -0500 | Stephane Pareilleux | Merge pull request #835 from GuitarAlchemist/fix/neo-riemannian-catalog |
+| 2026-11-11 15:57:46 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-11 15:43:30 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-11 [skip ci] |
+| 2026-11-11 15:02:01 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-11 [skip ci] |
 | 2026-11-11 13:09:47 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-11 [skip ci] |
 | 2026-11-11 13:06:13 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-11 [skip ci] |
 | 2026-11-11 07:54:09 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-11T07:54Z [skip ci] |
 | 2026-11-11 04:13:01 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-11 [skip ci] |
 | 2026-11-11 04:12:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-11 [skip ci] |
-| 2026-11-11 04:12:06 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-11T04-11-49Z.json [skip ci] |
-| 2026-11-10 23:11:29 -0500 | Stephane Pareilleux | ci(frontend): install with npm 11.6.0, past npm 10's edgesOut crash (#846) |
-| 2026-11-10 16:15:18 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-10 15:57:47 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-10 [skip ci] |
-| 2026-11-10 15:30:31 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-10 [skip ci] |
-| 2026-11-10 13:55:59 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-10 [skip ci] |
-| 2026-11-10 13:54:38 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-10 [skip ci] |
-| 2026-11-10 04:41:27 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-10T04:41Z [skip ci] |
-| 2026-11-09 23:10:55 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W46 [skip ci] |
-| 2026-11-09 18:31:32 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-09 18:20:41 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-11-09 [skip ci] |
-| 2026-11-09 18:00:58 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-09 [skip ci] |
-| 2026-11-09 17:22:45 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-09 [skip ci] |
-| 2026-11-09 14:39:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-09 [skip ci] |
-| 2026-11-09 14:34:55 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-09 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-11 13:24 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-13 14:39 UTC.*
