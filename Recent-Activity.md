@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-14 23:42:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 23:41:13 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 23:40:56 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T23-40-54Z.json [skip ci] |
+| 2026-11-14 18:40:33 -0500 | Stephane Pareilleux | Merge pull request #812 from GuitarAlchemist/fix/build-ci |
+| 2026-11-14 22:02:37 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 22:01:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 22:00:54 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T22-00-51Z.json [skip ci] |
+| 2026-11-14 17:00:33 -0500 | Stephane Pareilleux | Merge pull request #857 from GuitarAlchemist/chore/hooks-go |
+| 2026-11-14 16:13:04 -0500 | Stephane Pareilleux | fix(deps): upgrade Aspire to 13.6.5, clearing the Aspire and MessagePack advisories |
+| 2026-11-14 16:11:58 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/build-ci-812-work |
+| 2026-11-14 19:20:11 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-14T19:20Z [skip ci] |
+| 2026-11-14 11:15:23 -0500 | Stephane Pareilleux | fix(hooks): compare loop activity timestamps as instants |
+| 2026-11-14 10:31:43 -0500 | Stephane Pareilleux | chore(hooks): port every Claude Code hook to Go (go/claudehooks) |
+| 2026-11-14 14:53:26 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-11-14 14:39:57 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-14 [skip ci] |
 | 2026-11-14 14:02:59 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-14 [skip ci] |
 | 2026-11-14 12:41:38 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
 | 2026-11-14 12:39:26 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-14 [skip ci] |
 | 2026-11-14 02:26:26 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
 | 2026-11-14 02:25:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 02:24:51 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-24-48Z.json [skip ci] |
-| 2026-11-13 21:24:27 -0500 | Stephane Pareilleux | Merge pull request #766 from GuitarAlchemist/fix/760-sse-error-event |
-| 2026-11-14 02:20:01 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 02:17:53 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 02:17:22 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-17-22Z.json [skip ci] |
-| 2026-11-13 21:17:00 -0500 | Stephane Pareilleux | Merge pull request #780 from GuitarAlchemist/fix/771-key-identification |
-| 2026-11-14 02:16:44 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 02:16:40 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-16-34Z.json [skip ci] |
-| 2026-11-13 21:16:34 -0500 | Stephane Pareilleux | Merge pull request #637 from GuitarAlchemist/codex/629-policy-readiness |
-| 2026-11-14 02:16:17 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
-| 2026-11-13 21:16:15 -0500 | Stephane Pareilleux | Merge pull request #820 from GuitarAlchemist/fix/chord-symbol-parser |
-| 2026-11-14 02:15:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-15-51Z.json [skip ci] |
-| 2026-11-14 02:15:48 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 02:15:29 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-15-23Z.json [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-14 14:53 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-14 23:42 UTC.*
