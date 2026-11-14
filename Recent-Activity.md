@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-11-13 13:36:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-13 [skip ci] |
-| 2026-11-13 13:33:41 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-13 [skip ci] |
-| 2026-11-12 16:40:45 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-12 16:27:57 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-12 [skip ci] |
-| 2026-11-12 15:54:42 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-12 [skip ci] |
-| 2026-11-12 14:12:39 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-12 [skip ci] |
-| 2026-11-12 14:09:13 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-12 [skip ci] |
-| 2026-11-12 12:59:06 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-12T12:59Z [skip ci] |
-| 2026-11-11 22:05:28 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-11 [skip ci] |
-| 2026-11-11 22:04:24 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-11T22-04-21Z.json [skip ci] |
-| 2026-11-11 22:04:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-11 [skip ci] |
-| 2026-11-11 17:03:42 -0500 | Stephane Pareilleux | Merge pull request #835 from GuitarAlchemist/fix/neo-riemannian-catalog |
-| 2026-11-11 15:57:46 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-11 15:43:30 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-11 [skip ci] |
-| 2026-11-11 15:02:01 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-11 [skip ci] |
-| 2026-11-11 13:09:47 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-11 [skip ci] |
-| 2026-11-11 13:06:13 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-11 [skip ci] |
-| 2026-11-11 07:54:09 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-11T07:54Z [skip ci] |
-| 2026-11-11 04:13:01 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-11 [skip ci] |
-| 2026-11-11 04:12:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-11 [skip ci] |
+| 2026-11-14 14:39:57 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 14:02:59 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 12:41:38 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 12:39:26 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 02:26:26 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 02:25:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 02:24:51 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-24-48Z.json [skip ci] |
+| 2026-11-13 21:24:27 -0500 | Stephane Pareilleux | Merge pull request #766 from GuitarAlchemist/fix/760-sse-error-event |
+| 2026-11-14 02:20:01 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 02:17:53 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 02:17:22 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-17-22Z.json [skip ci] |
+| 2026-11-13 21:17:00 -0500 | Stephane Pareilleux | Merge pull request #780 from GuitarAlchemist/fix/771-key-identification |
+| 2026-11-14 02:16:44 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 02:16:40 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-16-34Z.json [skip ci] |
+| 2026-11-13 21:16:34 -0500 | Stephane Pareilleux | Merge pull request #637 from GuitarAlchemist/codex/629-policy-readiness |
+| 2026-11-14 02:16:17 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
+| 2026-11-13 21:16:15 -0500 | Stephane Pareilleux | Merge pull request #820 from GuitarAlchemist/fix/chord-symbol-parser |
+| 2026-11-14 02:15:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-15-51Z.json [skip ci] |
+| 2026-11-14 02:15:48 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
+| 2026-11-14 02:15:29 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T02-15-23Z.json [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-13 14:39 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-14 14:53 UTC.*
