@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-11-15 15:07:38 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-15 [skip ci] |
-| 2026-11-15 14:39:08 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-15 [skip ci] |
-| 2026-11-15 13:07:38 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-15 [skip ci] |
-| 2026-11-15 13:04:35 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-15 [skip ci] |
-| 2026-11-14 23:42:13 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 23:41:13 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 23:40:56 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T23-40-54Z.json [skip ci] |
-| 2026-11-14 18:40:33 -0500 | Stephane Pareilleux | Merge pull request #812 from GuitarAlchemist/fix/build-ci |
-| 2026-11-14 22:02:37 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 22:01:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 22:00:54 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-14T22-00-51Z.json [skip ci] |
-| 2026-11-14 17:00:33 -0500 | Stephane Pareilleux | Merge pull request #857 from GuitarAlchemist/chore/hooks-go |
-| 2026-11-14 16:13:04 -0500 | Stephane Pareilleux | fix(deps): upgrade Aspire to 13.6.5, clearing the Aspire and MessagePack advisories |
-| 2026-11-14 16:11:58 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/build-ci-812-work |
-| 2026-11-14 19:20:11 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-14T19:20Z [skip ci] |
-| 2026-11-14 11:15:23 -0500 | Stephane Pareilleux | fix(hooks): compare loop activity timestamps as instants |
-| 2026-11-14 10:31:43 -0500 | Stephane Pareilleux | chore(hooks): port every Claude Code hook to Go (go/claudehooks) |
-| 2026-11-14 14:53:26 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-14 14:39:57 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-14 [skip ci] |
-| 2026-11-14 14:02:59 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-14 [skip ci] |
+| 2026-11-16 05:32:45 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-16 [skip ci] |
+| 2026-11-16 05:31:36 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-16 [skip ci] |
+| 2026-11-16 05:31:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-16T05-31-22Z.json [skip ci] |
+| 2026-11-16 00:31:04 -0500 | Stephane Pareilleux | Merge pull request #879 from GuitarAlchemist/refactor/cand4-move-chatbot-corpus-parity-tests |
+| 2026-11-16 05:30:55 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-16 [skip ci] |
+| 2026-11-16 05:29:50 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-16 [skip ci] |
+| 2026-11-16 05:29:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-16T05-29-47Z.json [skip ci] |
+| 2026-11-16 00:29:17 -0500 | Stephane Pareilleux | Merge pull request #878 from GuitarAlchemist/refactor/retire-gaapi-chord-vector-search |
+| 2026-11-15 23:27:40 -0500 | Stephane Pareilleux | docs(research): repoint chatbot baseline corpus links to GaApi.Tests |
+| 2026-11-15 23:26:41 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into refactor/retire-gaapi-chord-vector-search |
+| 2026-11-16 04:19:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-16 [skip ci] |
+| 2026-11-16 04:18:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-16 [skip ci] |
+| 2026-11-16 04:18:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-16T04-18-17Z.json [skip ci] |
+| 2026-11-15 23:17:58 -0500 | Stephane Pareilleux | Merge pull request #877 from GuitarAlchemist/refactor/chord-quality-single-reader |
+| 2026-11-16 04:08:31 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-16 [skip ci] |
+| 2026-11-16 04:07:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-16 [skip ci] |
+| 2026-11-16 04:07:00 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-16T04-06-59Z.json [skip ci] |
+| 2026-11-15 23:06:41 -0500 | Stephane Pareilleux | Merge pull request #876 from GuitarAlchemist/chore/remove-parked-business-configuration |
+| 2026-11-15 23:02:36 -0500 | Stephane Pareilleux | refactor(tests): move chat corpus and orchestrator cascade tests to GaApi.Tests |
+| 2026-11-15 22:41:35 -0500 | Stephane Pareilleux | docs: archive the retired chord vector-search docs |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-15 15:13 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-16 13:56 UTC.*
