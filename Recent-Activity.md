@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-11-16 05:32:45 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-16 [skip ci] |
-| 2026-11-16 05:31:36 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-16 [skip ci] |
-| 2026-11-16 05:31:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-16T05-31-22Z.json [skip ci] |
-| 2026-11-16 00:31:04 -0500 | Stephane Pareilleux | Merge pull request #879 from GuitarAlchemist/refactor/cand4-move-chatbot-corpus-parity-tests |
-| 2026-11-16 05:30:55 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-16 [skip ci] |
-| 2026-11-16 05:29:50 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-16 [skip ci] |
-| 2026-11-16 05:29:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-16T05-29-47Z.json [skip ci] |
-| 2026-11-16 00:29:17 -0500 | Stephane Pareilleux | Merge pull request #878 from GuitarAlchemist/refactor/retire-gaapi-chord-vector-search |
-| 2026-11-15 23:27:40 -0500 | Stephane Pareilleux | docs(research): repoint chatbot baseline corpus links to GaApi.Tests |
-| 2026-11-15 23:26:41 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into refactor/retire-gaapi-chord-vector-search |
-| 2026-11-16 04:19:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-16 [skip ci] |
-| 2026-11-16 04:18:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-16 [skip ci] |
-| 2026-11-16 04:18:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-16T04-18-17Z.json [skip ci] |
-| 2026-11-15 23:17:58 -0500 | Stephane Pareilleux | Merge pull request #877 from GuitarAlchemist/refactor/chord-quality-single-reader |
-| 2026-11-16 04:08:31 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-16 [skip ci] |
-| 2026-11-16 04:07:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-16 [skip ci] |
-| 2026-11-16 04:07:00 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-16T04-06-59Z.json [skip ci] |
-| 2026-11-15 23:06:41 -0500 | Stephane Pareilleux | Merge pull request #876 from GuitarAlchemist/chore/remove-parked-business-configuration |
-| 2026-11-15 23:02:36 -0500 | Stephane Pareilleux | refactor(tests): move chat corpus and orchestrator cascade tests to GaApi.Tests |
-| 2026-11-15 22:41:35 -0500 | Stephane Pareilleux | docs: archive the retired chord vector-search docs |
+| 2026-11-17 05:45:24 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 05:44:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 05:43:47 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T05-43-46Z.json [skip ci] |
+| 2026-11-17 00:43:28 -0500 | Stephane Pareilleux | fix(chatbot): honour the requested key in the progression-mood skill (#891) |
+| 2026-11-17 05:05:35 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 05:05:27 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T05-05-24Z.json [skip ci] |
+| 2026-11-17 05:05:05 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T05-04-58Z.json [skip ci] |
+| 2026-11-17 05:04:56 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 00:04:17 -0500 | Stephane Pareilleux | Merge pull request #900 from GuitarAlchemist/feat/gaapi-status-generation-health |
+| 2026-11-17 00:04:14 -0500 | Stephane Pareilleux | docs(adr): record GA as a modular monolith with no package registry yet (#901) |
+| 2026-11-17 04:41:18 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-17T04:41Z [skip ci] |
+| 2026-11-16 23:21:55 -0500 | Stephane Pareilleux | fix(chat): record a timed-out direct-chat fallback as a failed generation |
+| 2026-11-16 22:50:30 -0500 | Stephane Pareilleux | feat(gaapi): report a failed generation in /api/chatbot/status |
+| 2026-11-17 03:14:28 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T03-13-56Z.json [skip ci] |
+| 2026-11-17 03:14:22 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 03:14:01 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 03:13:34 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T03-13-32Z.json [skip ci] |
+| 2026-11-16 22:13:29 -0500 | Stephane Pareilleux | fix(chatbot): report a failed generation in /api/chatbot/status (#892) |
+| 2026-11-16 22:13:21 -0500 | Stephane Pareilleux | fix(chat): decline skills whose required argument is absent (#899) |
+| 2026-11-16 22:13:12 -0500 | Stephane Pareilleux | fix(anthropic): send workspace header, floor max_tokens, hide thinking (#898) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-16 13:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-17 13:43 UTC.*
