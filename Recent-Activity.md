@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-17 23:08:00 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 23:05:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 23:05:38 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T23-05-37Z.json [skip ci] |
+| 2026-11-17 18:05:18 -0500 | Stephane Pareilleux | fix(gaapi): accept "anthropic" as chat provider and reject unknown ones (#905) |
+| 2026-11-17 23:05:05 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 23:03:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 23:03:32 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T23-03-31Z.json [skip ci] |
+| 2026-11-17 18:03:12 -0500 | Stephane Pareilleux | fix(chatbot): voicing-comfort answers only real voicings of the chord (#894) |
+| 2026-11-17 17:28:42 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-17 17:14:27 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 16:49:17 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 15:06:52 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 15:02:47 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 14:42:42 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-17T14:42Z [skip ci] |
+| 2026-11-17 13:58:38 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 13:57:24 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
+| 2026-11-17 13:57:02 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T13-57-01Z.json [skip ci] |
+| 2026-11-17 08:56:40 -0500 | Stephane Pareilleux | fix(chat): stop skills and the voicing agent capturing free-form questions (#904) |
 | 2026-11-17 05:45:24 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
 | 2026-11-17 05:44:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 05:43:47 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T05-43-46Z.json [skip ci] |
-| 2026-11-17 00:43:28 -0500 | Stephane Pareilleux | fix(chatbot): honour the requested key in the progression-mood skill (#891) |
-| 2026-11-17 05:05:35 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 05:05:27 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T05-05-24Z.json [skip ci] |
-| 2026-11-17 05:05:05 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T05-04-58Z.json [skip ci] |
-| 2026-11-17 05:04:56 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 00:04:17 -0500 | Stephane Pareilleux | Merge pull request #900 from GuitarAlchemist/feat/gaapi-status-generation-health |
-| 2026-11-17 00:04:14 -0500 | Stephane Pareilleux | docs(adr): record GA as a modular monolith with no package registry yet (#901) |
-| 2026-11-17 04:41:18 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-17T04:41Z [skip ci] |
-| 2026-11-16 23:21:55 -0500 | Stephane Pareilleux | fix(chat): record a timed-out direct-chat fallback as a failed generation |
-| 2026-11-16 22:50:30 -0500 | Stephane Pareilleux | feat(gaapi): report a failed generation in /api/chatbot/status |
-| 2026-11-17 03:14:28 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T03-13-56Z.json [skip ci] |
-| 2026-11-17 03:14:22 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 03:14:01 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 03:13:34 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T03-13-32Z.json [skip ci] |
-| 2026-11-16 22:13:29 -0500 | Stephane Pareilleux | fix(chatbot): report a failed generation in /api/chatbot/status (#892) |
-| 2026-11-16 22:13:21 -0500 | Stephane Pareilleux | fix(chat): decline skills whose required argument is absent (#899) |
-| 2026-11-16 22:13:12 -0500 | Stephane Pareilleux | fix(anthropic): send workspace header, floor max_tokens, hide thinking (#898) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-17 13:43 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-18 00:20 UTC.*
