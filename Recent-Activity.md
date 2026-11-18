@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-18 00:33:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
+| 2026-11-18 00:31:07 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-31-04Z.json [skip ci] |
+| 2026-11-18 00:30:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
+| 2026-11-17 19:30:45 -0500 | Stephane Pareilleux | test(core): delete the two iconic-chord test files the project never compiled (#908) |
+| 2026-11-18 00:30:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
+| 2026-11-17 19:30:19 -0500 | Stephane Pareilleux | chore(demos): delete ChordNamingDemo, which only showed the removed naming stack (#907) |
+| 2026-11-18 00:29:59 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-29-57Z.json [skip ci] |
+| 2026-11-18 00:29:52 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
+| 2026-11-18 00:29:39 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-29-36Z.json [skip ci] |
+| 2026-11-17 19:29:32 -0500 | Stephane Pareilleux | feat(chat): stream chat runs as typed events through IChatIntake (#910) |
+| 2026-11-17 19:29:17 -0500 | Stephane Pareilleux | fix(chat): route and parse the four realistic questions of #888 (#897) |
+| 2026-11-18 00:29:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
+| 2026-11-18 00:28:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-28-45Z.json [skip ci] |
+| 2026-11-17 19:28:27 -0500 | Stephane Pareilleux | fix(anthropic): low effort, 8192 floor, prompt caching, no raw agent JSON (#903) |
 | 2026-11-17 23:08:00 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
 | 2026-11-17 23:05:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
 | 2026-11-17 23:05:38 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T23-05-37Z.json [skip ci] |
 | 2026-11-17 18:05:18 -0500 | Stephane Pareilleux | fix(gaapi): accept "anthropic" as chat provider and reject unknown ones (#905) |
 | 2026-11-17 23:05:05 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
 | 2026-11-17 23:03:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 23:03:32 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T23-03-31Z.json [skip ci] |
-| 2026-11-17 18:03:12 -0500 | Stephane Pareilleux | fix(chatbot): voicing-comfort answers only real voicings of the chord (#894) |
-| 2026-11-17 17:28:42 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-17 17:14:27 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 16:49:17 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 15:06:52 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 15:02:47 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 14:42:42 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-17T14:42Z [skip ci] |
-| 2026-11-17 13:58:38 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 13:57:24 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 13:57:02 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T13-57-01Z.json [skip ci] |
-| 2026-11-17 08:56:40 -0500 | Stephane Pareilleux | fix(chat): stop skills and the voicing agent capturing free-form questions (#904) |
-| 2026-11-17 05:45:24 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 05:44:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-18 00:20 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-18 01:34 UTC.*
