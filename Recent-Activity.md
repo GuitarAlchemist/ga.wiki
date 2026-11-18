@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-18 04:02:44 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
+| 2026-11-18 04:01:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
+| 2026-11-18 04:01:07 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T04-01-06Z.json [skip ci] |
+| 2026-11-17 23:00:47 -0500 | Stephane Pareilleux | fix(chat): decline chord substitution when the only root is the key (#911) |
+| 2026-11-18 02:43:01 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
+| 2026-11-18 02:42:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
+| 2026-11-18 02:41:40 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T02-41-38Z.json [skip ci] |
+| 2026-11-17 21:41:18 -0500 | Stephane Pareilleux | fix(search): rank voicings of the parsed chord first in OPTIC-K retrieval (#906) |
 | 2026-11-18 00:33:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
 | 2026-11-18 00:31:07 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-31-04Z.json [skip ci] |
 | 2026-11-18 00:30:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
@@ -18,14 +26,6 @@
 | 2026-11-17 19:29:32 -0500 | Stephane Pareilleux | feat(chat): stream chat runs as typed events through IChatIntake (#910) |
 | 2026-11-17 19:29:17 -0500 | Stephane Pareilleux | fix(chat): route and parse the four realistic questions of #888 (#897) |
 | 2026-11-18 00:29:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
-| 2026-11-18 00:28:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-28-45Z.json [skip ci] |
-| 2026-11-17 19:28:27 -0500 | Stephane Pareilleux | fix(anthropic): low effort, 8192 floor, prompt caching, no raw agent JSON (#903) |
-| 2026-11-17 23:08:00 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 23:05:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 23:05:38 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-17T23-05-37Z.json [skip ci] |
-| 2026-11-17 18:05:18 -0500 | Stephane Pareilleux | fix(gaapi): accept "anthropic" as chat provider and reject unknown ones (#905) |
-| 2026-11-17 23:05:05 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-17 [skip ci] |
-| 2026-11-17 23:03:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-17 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-18 01:34 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-18 13:47 UTC.*
