@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-11-18 04:02:44 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
-| 2026-11-18 04:01:19 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
-| 2026-11-18 04:01:07 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T04-01-06Z.json [skip ci] |
-| 2026-11-17 23:00:47 -0500 | Stephane Pareilleux | fix(chat): decline chord substitution when the only root is the key (#911) |
-| 2026-11-18 02:43:01 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
-| 2026-11-18 02:42:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
-| 2026-11-18 02:41:40 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T02-41-38Z.json [skip ci] |
-| 2026-11-17 21:41:18 -0500 | Stephane Pareilleux | fix(search): rank voicings of the parsed chord first in OPTIC-K retrieval (#906) |
-| 2026-11-18 00:33:56 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
-| 2026-11-18 00:31:07 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-31-04Z.json [skip ci] |
-| 2026-11-18 00:30:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
-| 2026-11-17 19:30:45 -0500 | Stephane Pareilleux | test(core): delete the two iconic-chord test files the project never compiled (#908) |
-| 2026-11-18 00:30:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-18 [skip ci] |
-| 2026-11-17 19:30:19 -0500 | Stephane Pareilleux | chore(demos): delete ChordNamingDemo, which only showed the removed naming stack (#907) |
-| 2026-11-18 00:29:59 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-29-57Z.json [skip ci] |
-| 2026-11-18 00:29:52 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
-| 2026-11-18 00:29:39 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-18T00-29-36Z.json [skip ci] |
-| 2026-11-17 19:29:32 -0500 | Stephane Pareilleux | feat(chat): stream chat runs as typed events through IChatIntake (#910) |
-| 2026-11-17 19:29:17 -0500 | Stephane Pareilleux | fix(chat): route and parse the four realistic questions of #888 (#897) |
-| 2026-11-18 00:29:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-18 [skip ci] |
+| 2026-11-19 13:35:34 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-19T13:35Z [skip ci] |
+| 2026-11-19 05:33:35 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 05:32:37 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T05-32-34Z.json [skip ci] |
+| 2026-11-19 05:32:28 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 05:32:12 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T05-32-11Z.json [skip ci] |
+| 2026-11-19 00:31:53 -0500 | Stephane Pareilleux | fix(chat): decline tag-only voicing follow-ups so a history-reading agent answers (#920) |
+| 2026-11-19 00:31:50 -0500 | Stephane Pareilleux | feat(chat): record each agent LLM call as an llm.call trace step (#919) |
+| 2026-11-19 04:49:12 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 04:47:53 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 04:47:34 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T04-47-32Z.json [skip ci] |
+| 2026-11-18 23:47:12 -0500 | Stephane Pareilleux | fix(chat): cache agent-description embeddings across router scopes (#918) |
+| 2026-11-19 02:33:52 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 02:32:36 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 02:32:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T02-32-16Z.json [skip ci] |
+| 2026-11-18 21:31:56 -0500 | Stephane Pareilleux | fix(chat): decline hand-pain complaints that name no chord in VoicingComfortSkill (#917) |
+| 2026-11-19 00:10:14 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 00:09:02 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T00-09-00Z.json [skip ci] |
+| 2026-11-19 00:08:49 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 00:08:40 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T00-08-36Z.json [skip ci] |
+| 2026-11-18 19:08:30 -0500 | Stephane Pareilleux | fix(chat): route open questions to the agents instead of the nearest skill (#915) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-18 13:47 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-19 13:46 UTC.*
