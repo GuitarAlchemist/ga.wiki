@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-20 16:49:47 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-20 16:31:25 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-20 [skip ci] |
+| 2026-11-20 16:00:33 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-20 [skip ci] |
+| 2026-11-20 14:33:48 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-20 [skip ci] |
+| 2026-11-20 14:32:01 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-20 [skip ci] |
+| 2026-11-20 03:35:27 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-20T03:35Z [skip ci] |
+| 2026-11-20 00:25:28 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-20 [skip ci] |
+| 2026-11-20 00:24:21 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-20 [skip ci] |
+| 2026-11-20 00:24:08 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-20T00-24-07Z.json [skip ci] |
+| 2026-11-19 19:23:49 -0500 | Stephane Pareilleux | fix(chat): let the self-critique passes see the conversation (#923) |
+| 2026-11-19 17:11:23 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-19 16:57:58 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 16:29:16 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 14:52:56 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
+| 2026-11-19 14:50:58 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-19 [skip ci] |
 | 2026-11-19 13:35:34 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-19T13:35Z [skip ci] |
 | 2026-11-19 05:33:35 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
 | 2026-11-19 05:32:37 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T05-32-34Z.json [skip ci] |
 | 2026-11-19 05:32:28 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
 | 2026-11-19 05:32:12 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T05-32-11Z.json [skip ci] |
-| 2026-11-19 00:31:53 -0500 | Stephane Pareilleux | fix(chat): decline tag-only voicing follow-ups so a history-reading agent answers (#920) |
-| 2026-11-19 00:31:50 -0500 | Stephane Pareilleux | feat(chat): record each agent LLM call as an llm.call trace step (#919) |
-| 2026-11-19 04:49:12 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 04:47:53 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 04:47:34 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T04-47-32Z.json [skip ci] |
-| 2026-11-18 23:47:12 -0500 | Stephane Pareilleux | fix(chat): cache agent-description embeddings across router scopes (#918) |
-| 2026-11-19 02:33:52 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 02:32:36 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 02:32:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T02-32-16Z.json [skip ci] |
-| 2026-11-18 21:31:56 -0500 | Stephane Pareilleux | fix(chat): decline hand-pain complaints that name no chord in VoicingComfortSkill (#917) |
-| 2026-11-19 00:10:14 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 00:09:02 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T00-09-00Z.json [skip ci] |
-| 2026-11-19 00:08:49 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 00:08:40 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T00-08-36Z.json [skip ci] |
-| 2026-11-18 19:08:30 -0500 | Stephane Pareilleux | fix(chat): route open questions to the agents instead of the nearest skill (#915) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-19 13:46 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-21 01:15 UTC.*
