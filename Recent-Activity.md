@@ -6,6 +6,18 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-22 16:03:29 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-22 15:48:33 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-22 [skip ci] |
+| 2026-11-22 15:11:43 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-22 [skip ci] |
+| 2026-11-22 13:45:10 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-22 [skip ci] |
+| 2026-11-22 13:43:31 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-22 [skip ci] |
+| 2026-11-22 08:15:39 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-22T08:15Z [skip ci] |
+| 2026-11-21 15:58:50 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-21 15:48:59 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-21 [skip ci] |
+| 2026-11-21 15:15:15 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-21 [skip ci] |
+| 2026-11-21 13:52:31 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-21 [skip ci] |
+| 2026-11-21 13:50:50 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-21 [skip ci] |
+| 2026-11-21 11:28:25 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-21T11:28Z [skip ci] |
 | 2026-11-20 16:49:47 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-11-20 16:31:25 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-20 [skip ci] |
 | 2026-11-20 16:00:33 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-20 [skip ci] |
@@ -14,18 +26,6 @@
 | 2026-11-20 03:35:27 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-20T03:35Z [skip ci] |
 | 2026-11-20 00:25:28 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-20 [skip ci] |
 | 2026-11-20 00:24:21 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-20 [skip ci] |
-| 2026-11-20 00:24:08 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-20T00-24-07Z.json [skip ci] |
-| 2026-11-19 19:23:49 -0500 | Stephane Pareilleux | fix(chat): let the self-critique passes see the conversation (#923) |
-| 2026-11-19 17:11:23 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-19 16:57:58 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 16:29:16 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 14:52:56 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 14:50:58 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 13:35:34 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-19T13:35Z [skip ci] |
-| 2026-11-19 05:33:35 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 05:32:37 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T05-32-34Z.json [skip ci] |
-| 2026-11-19 05:32:28 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-19 [skip ci] |
-| 2026-11-19 05:32:12 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-19T05-32-11Z.json [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-21 01:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-23 01:18 UTC.*
