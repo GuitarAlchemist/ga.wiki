@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-26 18:15:06 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-26 17:59:21 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-26 [skip ci] |
 | 2026-11-26 17:39:28 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-26 [skip ci] |
 | 2026-11-26 15:59:04 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-26 [skip ci] |
 | 2026-11-26 15:57:06 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-26 [skip ci] |
@@ -24,8 +26,6 @@
 | 2026-11-24 16:40:03 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-24 [skip ci] |
 | 2026-11-24 13:59:51 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-24T13:59Z [skip ci] |
 | 2026-11-24 01:16:57 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W48 [skip ci] |
-| 2026-11-23 19:58:17 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-23 19:51:37 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-11-23 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-26 17:45 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-27 01:10 UTC.*
