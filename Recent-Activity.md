@@ -6,6 +6,15 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-28 16:05:28 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-28 [skip ci] |
+| 2026-11-28 14:43:12 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-28 [skip ci] |
+| 2026-11-28 14:41:09 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-28 [skip ci] |
+| 2026-11-28 08:09:12 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-28T08:09Z [skip ci] |
+| 2026-11-27 17:57:15 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-27 17:45:04 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-27 [skip ci] |
+| 2026-11-27 17:23:02 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-27 [skip ci] |
+| 2026-11-27 15:47:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-27 [skip ci] |
+| 2026-11-27 15:45:48 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-27 [skip ci] |
 | 2026-11-27 05:11:25 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-27T05:11Z [skip ci] |
 | 2026-11-26 18:15:06 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-11-26 17:59:21 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-26 [skip ci] |
@@ -17,15 +26,6 @@
 | 2026-11-25 18:31:21 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-11-25 18:18:32 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-25 [skip ci] |
 | 2026-11-25 17:54:43 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-25 [skip ci] |
-| 2026-11-25 16:24:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-25 [skip ci] |
-| 2026-11-25 16:22:33 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-25 [skip ci] |
-| 2026-11-24 23:32:51 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-24T23:32Z [skip ci] |
-| 2026-11-24 19:25:45 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-24 19:14:22 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-24 [skip ci] |
-| 2026-11-24 18:48:01 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-24 [skip ci] |
-| 2026-11-24 16:41:08 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-24 [skip ci] |
-| 2026-11-24 16:40:03 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-24 [skip ci] |
-| 2026-11-24 13:59:51 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-24T13:59Z [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-27 13:42 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-28 16:18 UTC.*
