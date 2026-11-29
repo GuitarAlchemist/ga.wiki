@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-11-28 16:05:28 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-28 [skip ci] |
-| 2026-11-28 14:43:12 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-28 [skip ci] |
-| 2026-11-28 14:41:09 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-28 [skip ci] |
-| 2026-11-28 08:09:12 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-28T08:09Z [skip ci] |
-| 2026-11-27 17:57:15 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-27 17:45:04 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-27 [skip ci] |
-| 2026-11-27 17:23:02 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-27 [skip ci] |
-| 2026-11-27 15:47:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-27 [skip ci] |
-| 2026-11-27 15:45:48 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-27 [skip ci] |
-| 2026-11-27 05:11:25 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-27T05:11Z [skip ci] |
-| 2026-11-26 18:15:06 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-26 17:59:21 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-26 [skip ci] |
-| 2026-11-26 17:39:28 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-26 [skip ci] |
-| 2026-11-26 15:59:04 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-26 [skip ci] |
-| 2026-11-26 15:57:06 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-26 [skip ci] |
-| 2026-11-26 02:55:57 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-26T02:55Z [skip ci] |
-| 2026-11-25 19:27:30 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-25T19:27Z [skip ci] |
-| 2026-11-25 18:31:21 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-25 18:18:32 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-25 [skip ci] |
-| 2026-11-25 17:54:43 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-25 [skip ci] |
+| 2026-11-29 16:09:25 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-29 [skip ci] |
+| 2026-11-29 14:43:42 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-29 [skip ci] |
+| 2026-11-29 14:41:36 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-29 [skip ci] |
+| 2026-11-29 03:50:05 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-29T03:50Z [skip ci] |
+| 2026-11-29 03:35:23 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-11-29 [skip ci] |
+| 2026-11-29 03:01:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T03-01-43Z.json [skip ci] |
+| 2026-11-29 03:01:29 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-29 [skip ci] |
+| 2026-11-29 03:01:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-29 [skip ci] |
+| 2026-11-28 22:01:12 -0500 | Stephane Pareilleux | Merge pull request #935 from GuitarAlchemist/feat/convo-streaming |
+| 2026-11-28 22:01:01 -0500 | Stephane Pareilleux | Merge pull request #934 from GuitarAlchemist/feat/gaapi-no-ollama |
+| 2026-11-28 22:00:54 -0500 | Stephane Pareilleux | Merge pull request #929 from GuitarAlchemist/feat/generate-client-seam |
+| 2026-11-28 22:00:35 -0500 | Stephane Pareilleux | Merge pull request #924 from GuitarAlchemist/feat/chatbot-eval-ci |
+| 2026-11-29 03:00:26 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T03-00-25Z.json [skip ci] |
+| 2026-11-29 03:00:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-29 [skip ci] |
+| 2026-11-29 03:00:08 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T03-00-06Z.json [skip ci] |
+| 2026-11-28 21:59:57 -0500 | Stephane Pareilleux | chore(test): add weekly mutation testing over the chord code (#943) |
+| 2026-11-28 21:59:46 -0500 | Stephane Pareilleux | chore: delete dead GaChatbot console, its tests and DocumentProcessing service (#936) |
+| 2026-11-29 02:55:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-29 [skip ci] |
+| 2026-11-29 02:53:39 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T02-53-31Z.json [skip ci] |
+| 2026-11-29 02:53:13 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T02-53-10Z.json [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-28 16:18 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-29 16:32 UTC.*

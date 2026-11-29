@@ -17,6 +17,7 @@
 .claude/local-template
 .claude/skills
 .claude/workflows
+.config
 .devcontainer
 .playwright-mcp
 .sentrux
@@ -27,7 +28,6 @@ AllProjects.AppHost/Properties
 AllProjects.ServiceDefaults
 Apps
 Apps/FloorManager
-Apps/GaChatbot
 Apps/GaChatbot.Api
 Apps/GaChatbotCli
 Apps/GaCli
