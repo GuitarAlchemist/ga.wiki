@@ -6,6 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-30 05:36:49 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-30 [skip ci] |
+| 2026-11-30 05:36:12 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-30 [skip ci] |
+| 2026-11-30 05:35:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-30T05-35-52Z.json [skip ci] |
+| 2026-11-30 00:35:31 -0500 | Stephane Pareilleux | fix(ci): start the Playwright GaApi with explicit providers (#948) |
+| 2026-11-29 17:54:56 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-11-29 [skip ci] |
+| 2026-11-29 16:49:24 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-11-29 16:38:30 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-29 [skip ci] |
 | 2026-11-29 16:09:25 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-29 [skip ci] |
 | 2026-11-29 14:43:42 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-29 [skip ci] |
 | 2026-11-29 14:41:36 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-29 [skip ci] |
@@ -19,13 +26,6 @@
 | 2026-11-28 22:00:54 -0500 | Stephane Pareilleux | Merge pull request #929 from GuitarAlchemist/feat/generate-client-seam |
 | 2026-11-28 22:00:35 -0500 | Stephane Pareilleux | Merge pull request #924 from GuitarAlchemist/feat/chatbot-eval-ci |
 | 2026-11-29 03:00:26 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T03-00-25Z.json [skip ci] |
-| 2026-11-29 03:00:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 03:00:08 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T03-00-06Z.json [skip ci] |
-| 2026-11-28 21:59:57 -0500 | Stephane Pareilleux | chore(test): add weekly mutation testing over the chord code (#943) |
-| 2026-11-28 21:59:46 -0500 | Stephane Pareilleux | chore: delete dead GaChatbot console, its tests and DocumentProcessing service (#936) |
-| 2026-11-29 02:55:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 02:53:39 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T02-53-31Z.json [skip ci] |
-| 2026-11-29 02:53:13 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T02-53-10Z.json [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-29 16:32 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-30 13:56 UTC.*
