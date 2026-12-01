@@ -28,7 +28,6 @@ AllProjects.AppHost/Properties
 AllProjects.ServiceDefaults
 Apps
 Apps/FloorManager
-Apps/GaChatbot.Api
 Apps/GaChatbotCli
 Apps/GaCli
 Apps/GaMemoryCli
@@ -43,6 +42,7 @@ Apps/ga-client
 Apps/ga-dashboard
 Apps/ga-graphiti-service
 Apps/ga-server
+Apps/hand-pose-service
 ```
 
 ---

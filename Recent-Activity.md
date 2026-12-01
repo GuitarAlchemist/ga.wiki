@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-11-30 05:36:49 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-30 [skip ci] |
-| 2026-11-30 05:36:12 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-30 [skip ci] |
-| 2026-11-30 05:35:53 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-30T05-35-52Z.json [skip ci] |
-| 2026-11-30 00:35:31 -0500 | Stephane Pareilleux | fix(ci): start the Playwright GaApi with explicit providers (#948) |
-| 2026-11-29 17:54:56 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 16:49:24 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-11-29 16:38:30 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 16:09:25 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 14:43:42 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 14:41:36 +0000 | github-actions[bot] | chore(quality): chatbot-qa snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 03:50:05 +0000 | github-actions[bot] | chore(presence): snapshot 2026-11-29T03:50Z [skip ci] |
-| 2026-11-29 03:35:23 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 03:01:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T03-01-43Z.json [skip ci] |
-| 2026-11-29 03:01:29 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-11-29 [skip ci] |
-| 2026-11-29 03:01:21 +0000 | github-actions[bot] | chore(quality): snapshot 2026-11-29 [skip ci] |
-| 2026-11-28 22:01:12 -0500 | Stephane Pareilleux | Merge pull request #935 from GuitarAlchemist/feat/convo-streaming |
-| 2026-11-28 22:01:01 -0500 | Stephane Pareilleux | Merge pull request #934 from GuitarAlchemist/feat/gaapi-no-ollama |
-| 2026-11-28 22:00:54 -0500 | Stephane Pareilleux | Merge pull request #929 from GuitarAlchemist/feat/generate-client-seam |
-| 2026-11-28 22:00:35 -0500 | Stephane Pareilleux | Merge pull request #924 from GuitarAlchemist/feat/chatbot-eval-ci |
-| 2026-11-29 03:00:26 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-11-29T03-00-25Z.json [skip ci] |
+| 2026-12-01 13:46:55 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 13:44:46 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 13:44:32 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T13-44-31Z.json [skip ci] |
+| 2026-12-01 08:44:09 -0500 | Stephane Pareilleux | fix(chat): answer the minor 12-bar blues deterministically (#972) |
+| 2026-12-01 05:43:35 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 05:42:25 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 05:42:09 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T05-42-07Z.json [skip ci] |
+| 2026-12-01 00:41:47 -0500 | Stephane Pareilleux | feat(eval): add abrun, an A/B between two running GaApi hosts (#968) |
+| 2026-12-01 05:25:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 05:24:20 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 05:24:16 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T05-24-15Z.json [skip ci] |
+| 2026-12-01 00:23:55 -0500 | Stephane Pareilleux | fix(chat): answer the blues and open-chord turns of a long session (#966) |
+| 2026-12-01 05:23:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 05:22:49 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T05-22-47Z.json [skip ci] |
+| 2026-12-01 00:22:27 -0500 | Stephane Pareilleux | chore(env): warn on a full disk, clean idle worktree builds, test facts not prose (#969) |
+| 2026-12-01 04:41:36 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 04:40:28 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
+| 2026-12-01 04:40:18 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T04-40-15Z.json [skip ci] |
+| 2026-11-30 23:39:54 -0500 | Stephane Pareilleux | test(chat): accept the note-claim check before a chord's spelling (#967) |
+| 2026-12-01 04:16:02 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W49 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-30 13:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-01 13:48 UTC.*
