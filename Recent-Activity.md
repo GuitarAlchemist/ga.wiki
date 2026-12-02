@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-12-01 13:46:55 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 13:44:46 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 13:44:32 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T13-44-31Z.json [skip ci] |
-| 2026-12-01 08:44:09 -0500 | Stephane Pareilleux | fix(chat): answer the minor 12-bar blues deterministically (#972) |
-| 2026-12-01 05:43:35 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 05:42:25 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 05:42:09 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T05-42-07Z.json [skip ci] |
-| 2026-12-01 00:41:47 -0500 | Stephane Pareilleux | feat(eval): add abrun, an A/B between two running GaApi hosts (#968) |
-| 2026-12-01 05:25:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 05:24:20 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 05:24:16 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T05-24-15Z.json [skip ci] |
-| 2026-12-01 00:23:55 -0500 | Stephane Pareilleux | fix(chat): answer the blues and open-chord turns of a long session (#966) |
-| 2026-12-01 05:23:02 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 05:22:49 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T05-22-47Z.json [skip ci] |
-| 2026-12-01 00:22:27 -0500 | Stephane Pareilleux | chore(env): warn on a full disk, clean idle worktree builds, test facts not prose (#969) |
-| 2026-12-01 04:41:36 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 04:40:28 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-01 [skip ci] |
-| 2026-12-01 04:40:18 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-01T04-40-15Z.json [skip ci] |
-| 2026-11-30 23:39:54 -0500 | Stephane Pareilleux | test(chat): accept the note-claim check before a chord's spelling (#967) |
-| 2026-12-01 04:16:02 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W49 [skip ci] |
+| 2026-12-02 05:33:11 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-02 05:14:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-02 [skip ci] |
+| 2026-12-02 04:45:24 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-02T04:45Z [skip ci] |
+| 2026-12-02 04:15:31 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-02 [skip ci] |
+| 2026-12-02 03:28:34 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-02 [skip ci] |
+| 2026-12-02 03:27:50 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T03-27-49Z.json [skip ci] |
+| 2026-12-02 03:27:30 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-02 [skip ci] |
+| 2026-12-01 22:27:29 -0500 | Stephane Pareilleux | fix(chat): give a near-tie follow-up to the intent that resolves it (#977) |
+| 2026-12-02 03:27:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T03-27-16Z.json [skip ci] |
+| 2026-12-01 22:26:57 -0500 | Stephane Pareilleux | fix(compose): publish MongoDB on loopback only (#974) |
+| 2026-12-02 02:41:49 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-02 [skip ci] |
+| 2026-12-02 02:40:52 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-02 [skip ci] |
+| 2026-12-02 02:40:33 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T02-40-31Z.json [skip ci] |
+| 2026-12-01 21:40:09 -0500 | Stephane Pareilleux | test(routing-eval): gate elliptical follow-ups with their previous turn (#970) |
+| 2026-12-02 02:16:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-02 [skip ci] |
+| 2026-12-02 02:16:04 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T02-16-02Z.json [skip ci] |
+| 2026-12-02 02:16:01 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-02 [skip ci] |
+| 2026-12-02 02:15:44 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T02-15-42Z.json [skip ci] |
+| 2026-12-01 21:15:26 -0500 | Stephane Pareilleux | test(chatbot-eval): 8-turn sessions checked by an independent theory oracle (#965) |
+| 2026-12-01 21:15:21 -0500 | Stephane Pareilleux | ci: run the merge-queue checks on merge_group (#971) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-01 13:48 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-02 14:04 UTC.*
