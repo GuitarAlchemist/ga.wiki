@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-03 09:59:28 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-03 09:38:53 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-03 [skip ci] |
+| 2026-12-03 08:53:45 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-03 [skip ci] |
+| 2026-12-03 05:52:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-03 [skip ci] |
+| 2026-12-03 05:20:21 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-03T05:20Z [skip ci] |
 | 2026-12-02 05:33:11 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-02 05:14:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-02 [skip ci] |
 | 2026-12-02 04:45:24 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-02T04:45Z [skip ci] |
@@ -21,11 +26,6 @@
 | 2026-12-02 02:40:33 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T02-40-31Z.json [skip ci] |
 | 2026-12-01 21:40:09 -0500 | Stephane Pareilleux | test(routing-eval): gate elliptical follow-ups with their previous turn (#970) |
 | 2026-12-02 02:16:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-02 [skip ci] |
-| 2026-12-02 02:16:04 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T02-16-02Z.json [skip ci] |
-| 2026-12-02 02:16:01 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-02 [skip ci] |
-| 2026-12-02 02:15:44 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T02-15-42Z.json [skip ci] |
-| 2026-12-01 21:15:26 -0500 | Stephane Pareilleux | test(chatbot-eval): 8-turn sessions checked by an independent theory oracle (#965) |
-| 2026-12-01 21:15:21 -0500 | Stephane Pareilleux | ci: run the merge-queue checks on merge_group (#971) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-02 14:04 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-03 19:07 UTC.*
