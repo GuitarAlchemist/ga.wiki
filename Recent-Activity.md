@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-04 16:43:49 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-04 16:32:51 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-04 [skip ci] |
+| 2026-12-04 15:48:14 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-04 [skip ci] |
+| 2026-12-04 15:07:37 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-04T15:07Z [skip ci] |
+| 2026-12-04 06:33:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-04 [skip ci] |
+| 2026-12-04 06:10:20 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-04T06:10Z [skip ci] |
 | 2026-12-03 09:59:28 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-03 09:38:53 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-03 [skip ci] |
 | 2026-12-03 08:53:45 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-03 [skip ci] |
@@ -20,12 +26,6 @@
 | 2026-12-02 03:27:30 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-02 [skip ci] |
 | 2026-12-01 22:27:29 -0500 | Stephane Pareilleux | fix(chat): give a near-tie follow-up to the intent that resolves it (#977) |
 | 2026-12-02 03:27:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T03-27-16Z.json [skip ci] |
-| 2026-12-01 22:26:57 -0500 | Stephane Pareilleux | fix(compose): publish MongoDB on loopback only (#974) |
-| 2026-12-02 02:41:49 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-02 [skip ci] |
-| 2026-12-02 02:40:52 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-02 [skip ci] |
-| 2026-12-02 02:40:33 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T02-40-31Z.json [skip ci] |
-| 2026-12-01 21:40:09 -0500 | Stephane Pareilleux | test(routing-eval): gate elliptical follow-ups with their previous turn (#970) |
-| 2026-12-02 02:16:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-02 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-03 19:07 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-04 18:48 UTC.*
