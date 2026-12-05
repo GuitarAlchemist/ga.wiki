@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-05 12:45:23 -0500 | Stephane Pareilleux | fix(chat): answer which fret for a capo instead of a transposition (#973) |
+| 2026-12-05 16:54:26 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-05 16:42:34 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-05 [skip ci] |
+| 2026-12-05 16:16:25 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-05 [skip ci] |
+| 2026-12-05 14:52:40 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-05 [skip ci] |
 | 2026-12-04 16:43:49 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-04 16:32:51 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-04 [skip ci] |
 | 2026-12-04 15:48:14 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-04 [skip ci] |
@@ -21,11 +26,6 @@
 | 2026-12-02 05:14:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-02 [skip ci] |
 | 2026-12-02 04:45:24 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-02T04:45Z [skip ci] |
 | 2026-12-02 04:15:31 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-02 [skip ci] |
-| 2026-12-02 03:28:34 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-02 [skip ci] |
-| 2026-12-02 03:27:50 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T03-27-49Z.json [skip ci] |
-| 2026-12-02 03:27:30 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-02 [skip ci] |
-| 2026-12-01 22:27:29 -0500 | Stephane Pareilleux | fix(chat): give a near-tie follow-up to the intent that resolves it (#977) |
-| 2026-12-02 03:27:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-02T03-27-16Z.json [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-04 18:48 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-05 17:45 UTC.*
