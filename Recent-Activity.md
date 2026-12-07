@@ -6,6 +6,15 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-06 18:52:52 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-12-06 [skip ci] |
+| 2026-12-06 16:53:59 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-06 16:43:34 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-06 [skip ci] |
+| 2026-12-06 16:17:06 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-06 [skip ci] |
+| 2026-12-06 14:51:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-06 [skip ci] |
+| 2026-12-05 22:24:22 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-05T22:24Z [skip ci] |
+| 2026-12-05 17:46:49 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-05 [skip ci] |
+| 2026-12-05 17:45:57 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-05 [skip ci] |
+| 2026-12-05 17:45:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-05T17-45-42Z.json [skip ci] |
 | 2026-12-05 12:45:23 -0500 | Stephane Pareilleux | fix(chat): answer which fret for a capo instead of a transposition (#973) |
 | 2026-12-05 16:54:26 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-05 16:42:34 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-05 [skip ci] |
@@ -17,15 +26,6 @@
 | 2026-12-04 15:07:37 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-04T15:07Z [skip ci] |
 | 2026-12-04 06:33:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-04 [skip ci] |
 | 2026-12-04 06:10:20 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-04T06:10Z [skip ci] |
-| 2026-12-03 09:59:28 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-03 09:38:53 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-03 [skip ci] |
-| 2026-12-03 08:53:45 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-03 [skip ci] |
-| 2026-12-03 05:52:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-03 [skip ci] |
-| 2026-12-03 05:20:21 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-03T05:20Z [skip ci] |
-| 2026-12-02 05:33:11 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-02 05:14:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-02 [skip ci] |
-| 2026-12-02 04:45:24 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-02T04:45Z [skip ci] |
-| 2026-12-02 04:15:31 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-02 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-05 17:45 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-07 01:26 UTC.*
