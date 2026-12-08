@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-08 17:24:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-08 [skip ci] |
+| 2026-12-08 05:14:15 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-08T05:14Z [skip ci] |
+| 2026-12-08 03:13:04 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W50 [skip ci] |
 | 2026-12-07 21:33:32 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-07 21:26:11 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-12-07 [skip ci] |
 | 2026-12-07 21:12:39 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-07 [skip ci] |
@@ -23,9 +26,6 @@
 | 2026-12-07 04:55:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T04-55-47Z.json [skip ci] |
 | 2026-12-06 23:55:23 -0500 | Stephane Pareilleux | fix(dsl): spell diatonic degrees on their own letter (#984) |
 | 2026-12-07 03:39:19 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-07T03:39Z [skip ci] |
-| 2026-12-07 01:54:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 01:53:50 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 01:53:35 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T01-53-33Z.json [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-08 01:27 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-08 19:15 UTC.*
