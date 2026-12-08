@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-12-06 18:52:52 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-12-06 [skip ci] |
-| 2026-12-06 16:53:59 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-06 16:43:34 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-06 [skip ci] |
-| 2026-12-06 16:17:06 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-06 [skip ci] |
-| 2026-12-06 14:51:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-06 [skip ci] |
-| 2026-12-05 22:24:22 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-05T22:24Z [skip ci] |
-| 2026-12-05 17:46:49 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-05 [skip ci] |
-| 2026-12-05 17:45:57 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-05 [skip ci] |
-| 2026-12-05 17:45:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-05T17-45-42Z.json [skip ci] |
-| 2026-12-05 12:45:23 -0500 | Stephane Pareilleux | fix(chat): answer which fret for a capo instead of a transposition (#973) |
-| 2026-12-05 16:54:26 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-05 16:42:34 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-05 [skip ci] |
-| 2026-12-05 16:16:25 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-05 [skip ci] |
-| 2026-12-05 14:52:40 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-05 [skip ci] |
-| 2026-12-04 16:43:49 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-04 16:32:51 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-04 [skip ci] |
-| 2026-12-04 15:48:14 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-04 [skip ci] |
-| 2026-12-04 15:07:37 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-04T15:07Z [skip ci] |
-| 2026-12-04 06:33:17 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-04 [skip ci] |
-| 2026-12-04 06:10:20 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-04T06:10Z [skip ci] |
+| 2026-12-07 21:33:32 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-07 21:26:11 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 21:12:39 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 20:41:00 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 17:50:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 15:50:53 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-07T15:50Z [skip ci] |
+| 2026-12-07 05:26:33 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 05:25:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T05-25-41Z.json [skip ci] |
+| 2026-12-07 05:25:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 05:25:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T05-25-20Z.json [skip ci] |
+| 2026-12-07 00:25:04 -0500 | Stephane Pareilleux | docs(adr): propose the PostgreSQL verdict for ADR 0007 (#981) |
+| 2026-12-07 00:25:00 -0500 | Stephane Pareilleux | fix(chatbot-eval): report PASS, FAIL or INCONCLUSIVE so infrastructure failures never pass (#975) |
+| 2026-12-07 04:56:53 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 04:56:13 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 04:55:48 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T04-55-47Z.json [skip ci] |
+| 2026-12-06 23:55:23 -0500 | Stephane Pareilleux | fix(dsl): spell diatonic degrees on their own letter (#984) |
+| 2026-12-07 03:39:19 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-07T03:39Z [skip ci] |
+| 2026-12-07 01:54:51 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 01:53:50 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
+| 2026-12-07 01:53:35 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T01-53-33Z.json [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-07 01:26 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-08 01:27 UTC.*
