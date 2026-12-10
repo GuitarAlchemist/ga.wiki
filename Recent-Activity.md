@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-09 23:13:40 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-09 22:57:37 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-09 [skip ci] |
+| 2026-12-09 22:15:52 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-09 [skip ci] |
+| 2026-12-09 19:37:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-09 [skip ci] |
+| 2026-12-09 17:04:06 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-09T17:04Z [skip ci] |
 | 2026-12-08 20:07:27 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-08 19:55:01 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-08 [skip ci] |
 | 2026-12-08 19:26:29 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-08 [skip ci] |
@@ -21,11 +26,6 @@
 | 2026-12-07 05:26:33 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-07 [skip ci] |
 | 2026-12-07 05:25:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T05-25-41Z.json [skip ci] |
 | 2026-12-07 05:25:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 05:25:23 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T05-25-20Z.json [skip ci] |
-| 2026-12-07 00:25:04 -0500 | Stephane Pareilleux | docs(adr): propose the PostgreSQL verdict for ADR 0007 (#981) |
-| 2026-12-07 00:25:00 -0500 | Stephane Pareilleux | fix(chatbot-eval): report PASS, FAIL or INCONCLUSIVE so infrastructure failures never pass (#975) |
-| 2026-12-07 04:56:53 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 04:56:13 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-09 14:14 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-10 13:00 UTC.*
