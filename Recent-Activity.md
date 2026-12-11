@@ -6,6 +6,15 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-11 01:17:22 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-11 00:54:12 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-11 [skip ci] |
+| 2026-12-11 00:24:59 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-11T00:24Z [skip ci] |
+| 2026-12-10 23:56:46 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-10 [skip ci] |
+| 2026-12-10 21:35:48 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-10 [skip ci] |
+| 2026-12-10 15:32:47 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-10 [skip ci] |
+| 2026-12-10 15:31:47 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-10 [skip ci] |
+| 2026-12-10 15:31:07 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-10T15-31-07Z.json [skip ci] |
+| 2026-12-10 10:30:46 -0500 | Stephane Pareilleux | Draft: backend two-session streaming regression tests (#1000) |
 | 2026-12-09 23:13:40 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-09 22:57:37 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-09 [skip ci] |
 | 2026-12-09 22:15:52 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-09 [skip ci] |
@@ -17,15 +26,6 @@
 | 2026-12-08 17:24:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-08 [skip ci] |
 | 2026-12-08 05:14:15 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-08T05:14Z [skip ci] |
 | 2026-12-08 03:13:04 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W50 [skip ci] |
-| 2026-12-07 21:33:32 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-07 21:26:11 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 21:12:39 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 20:41:00 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 17:50:23 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 15:50:53 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-07T15:50Z [skip ci] |
-| 2026-12-07 05:26:33 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-07 [skip ci] |
-| 2026-12-07 05:25:43 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-07T05-25-41Z.json [skip ci] |
-| 2026-12-07 05:25:34 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-07 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-10 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-11 02:26 UTC.*
