@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-12-11 01:17:22 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-11 00:54:12 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-11 [skip ci] |
-| 2026-12-11 00:24:59 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-11T00:24Z [skip ci] |
-| 2026-12-10 23:56:46 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-10 [skip ci] |
-| 2026-12-10 21:35:48 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-10 [skip ci] |
-| 2026-12-10 15:32:47 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-10 [skip ci] |
-| 2026-12-10 15:31:47 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-10 [skip ci] |
-| 2026-12-10 15:31:07 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-10T15-31-07Z.json [skip ci] |
-| 2026-12-10 10:30:46 -0500 | Stephane Pareilleux | Draft: backend two-session streaming regression tests (#1000) |
-| 2026-12-09 23:13:40 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-09 22:57:37 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-09 [skip ci] |
-| 2026-12-09 22:15:52 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-09 [skip ci] |
-| 2026-12-09 19:37:58 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-09 [skip ci] |
-| 2026-12-09 17:04:06 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-09T17:04Z [skip ci] |
-| 2026-12-08 20:07:27 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-08 19:55:01 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-08 [skip ci] |
-| 2026-12-08 19:26:29 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-08 [skip ci] |
-| 2026-12-08 17:24:54 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-08 [skip ci] |
-| 2026-12-08 05:14:15 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-08T05:14Z [skip ci] |
-| 2026-12-08 03:13:04 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W50 [skip ci] |
+| 2026-12-13 23:35:59 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-13 23:21:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-13 [skip ci] |
+| 2026-12-13 22:44:27 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-13 [skip ci] |
+| 2026-12-13 20:34:53 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-13 [skip ci] |
+| 2026-12-13 14:43:23 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-13T14:43Z [skip ci] |
+| 2026-12-12 23:51:12 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-12 23:31:58 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-12 [skip ci] |
+| 2026-12-12 22:59:58 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-12 [skip ci] |
+| 2026-12-12 21:13:42 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-12 [skip ci] |
+| 2026-12-12 08:51:48 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-12T08:51Z [skip ci] |
+| 2026-12-12 01:17:43 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-12 00:59:48 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-12 [skip ci] |
+| 2026-12-12 00:22:06 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-12 [skip ci] |
+| 2026-12-12 00:01:11 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-12 [skip ci] |
+| 2026-12-11 23:59:32 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-11 [skip ci] |
+| 2026-12-11 23:59:20 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-11T23-59-18Z.json [skip ci] |
+| 2026-12-11 18:58:57 -0500 | Stephane Pareilleux | Merge PR #995: Preserve chatbot capo session state |
+| 2026-12-11 22:38:09 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-11 [skip ci] |
+| 2026-12-11 22:16:36 +0000 | claude[bot] | fix(chatbot): classify original French text before normalisation, keep a factual clause before a comma-question, spoken-French negation (#993) |
+| 2026-12-11 19:54:22 +0000 | claude[bot] | fix(chatbot): only affirmative sentences update the capo state; current-state follow-ups use the accepted state (#993) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-11 02:26 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-14 01:35 UTC.*
