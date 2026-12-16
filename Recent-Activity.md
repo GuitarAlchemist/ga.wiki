@@ -6,6 +6,17 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-16 02:53:17 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-16 [skip ci] |
+| 2026-12-16 01:43:22 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-16 [skip ci] |
+| 2026-12-15 11:01:21 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W51 [skip ci] |
+| 2026-12-15 04:43:23 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-15 04:31:15 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-12-15 [skip ci] |
+| 2026-12-15 04:17:00 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-15 [skip ci] |
+| 2026-12-15 03:26:50 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-15 [skip ci] |
+| 2026-12-15 02:17:50 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-15T02:17Z [skip ci] |
+| 2026-12-14 23:50:42 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-14 [skip ci] |
+| 2026-12-14 05:46:08 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-14T05:46Z [skip ci] |
+| 2026-12-14 01:35:12 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-12-14 [skip ci] |
 | 2026-12-13 23:35:59 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-13 23:21:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-13 [skip ci] |
 | 2026-12-13 22:44:27 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-13 [skip ci] |
@@ -15,17 +26,6 @@
 | 2026-12-12 23:31:58 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-12 [skip ci] |
 | 2026-12-12 22:59:58 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-12 [skip ci] |
 | 2026-12-12 21:13:42 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-12 [skip ci] |
-| 2026-12-12 08:51:48 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-12T08:51Z [skip ci] |
-| 2026-12-12 01:17:43 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-12 00:59:48 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-12 [skip ci] |
-| 2026-12-12 00:22:06 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-12 [skip ci] |
-| 2026-12-12 00:01:11 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-12 [skip ci] |
-| 2026-12-11 23:59:32 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-11 [skip ci] |
-| 2026-12-11 23:59:20 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-11T23-59-18Z.json [skip ci] |
-| 2026-12-11 18:58:57 -0500 | Stephane Pareilleux | Merge PR #995: Preserve chatbot capo session state |
-| 2026-12-11 22:38:09 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-11 [skip ci] |
-| 2026-12-11 22:16:36 +0000 | claude[bot] | fix(chatbot): classify original French text before normalisation, keep a factual clause before a comma-question, spoken-French negation (#993) |
-| 2026-12-11 19:54:22 +0000 | claude[bot] | fix(chatbot): only affirmative sentences update the capo state; current-state follow-ups use the accepted state (#993) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-14 01:35 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-16 03:12 UTC.*
