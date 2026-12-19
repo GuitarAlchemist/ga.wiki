@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-12-16 02:53:17 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-16 [skip ci] |
-| 2026-12-16 01:43:22 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-16 [skip ci] |
-| 2026-12-15 11:01:21 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W51 [skip ci] |
-| 2026-12-15 04:43:23 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-15 04:31:15 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-12-15 [skip ci] |
-| 2026-12-15 04:17:00 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-15 [skip ci] |
-| 2026-12-15 03:26:50 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-15 [skip ci] |
-| 2026-12-15 02:17:50 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-15T02:17Z [skip ci] |
-| 2026-12-14 23:50:42 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-14 [skip ci] |
-| 2026-12-14 05:46:08 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-14T05:46Z [skip ci] |
-| 2026-12-14 01:35:12 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-12-14 [skip ci] |
-| 2026-12-13 23:35:59 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-13 23:21:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-13 [skip ci] |
-| 2026-12-13 22:44:27 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-13 [skip ci] |
-| 2026-12-13 20:34:53 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-13 [skip ci] |
-| 2026-12-13 14:43:23 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-13T14:43Z [skip ci] |
-| 2026-12-12 23:51:12 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-12 23:31:58 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-12 [skip ci] |
-| 2026-12-12 22:59:58 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-12 [skip ci] |
-| 2026-12-12 21:13:42 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-12 [skip ci] |
+| 2026-12-19 13:56:06 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-19 13:44:31 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-19 [skip ci] |
+| 2026-12-19 13:04:04 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-19 [skip ci] |
+| 2026-12-19 11:12:50 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-19 [skip ci] |
+| 2026-12-19 08:20:10 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-19T08:20Z [skip ci] |
+| 2026-12-18 14:48:11 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-18 14:32:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-18 [skip ci] |
+| 2026-12-18 13:44:29 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-18 [skip ci] |
+| 2026-12-18 11:45:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-18 [skip ci] |
+| 2026-12-18 06:49:05 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-18T06:49Z [skip ci] |
+| 2026-12-18 02:18:27 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-18 [skip ci] |
+| 2026-12-18 02:17:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-18T02-17-00Z.json [skip ci] |
+| 2026-12-18 02:17:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-18 [skip ci] |
+| 2026-12-17 21:16:42 -0500 | Stephane Pareilleux | fix(chat): route explicit major-scale follow-ups without a model (#1006) |
+| 2026-12-17 15:54:38 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-17T15:54Z [skip ci] |
+| 2026-12-17 14:57:34 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-17 14:46:10 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-17 [skip ci] |
+| 2026-12-17 14:07:53 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-17 [skip ci] |
+| 2026-12-17 12:02:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-17 [skip ci] |
+| 2026-12-16 18:45:03 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-16 03:12 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-19 20:54 UTC.*
