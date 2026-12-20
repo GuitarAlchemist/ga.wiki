@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-20 15:53:53 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-12-20 [skip ci] |
+| 2026-12-20 14:11:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-20 13:57:41 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-20 [skip ci] |
+| 2026-12-20 13:09:51 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-20 [skip ci] |
+| 2026-12-20 11:21:37 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-20 [skip ci] |
+| 2026-12-20 06:41:10 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-20T06:41Z [skip ci] |
 | 2026-12-19 13:56:06 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 | 2026-12-19 13:44:31 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-19 [skip ci] |
 | 2026-12-19 13:04:04 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-19 [skip ci] |
@@ -20,12 +26,6 @@
 | 2026-12-18 02:17:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-18T02-17-00Z.json [skip ci] |
 | 2026-12-18 02:17:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-18 [skip ci] |
 | 2026-12-17 21:16:42 -0500 | Stephane Pareilleux | fix(chat): route explicit major-scale follow-ups without a model (#1006) |
-| 2026-12-17 15:54:38 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-17T15:54Z [skip ci] |
-| 2026-12-17 14:57:34 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-17 14:46:10 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-17 [skip ci] |
-| 2026-12-17 14:07:53 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-17 [skip ci] |
-| 2026-12-17 12:02:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-17 [skip ci] |
-| 2026-12-16 18:45:03 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-19 20:54 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-20 16:37 UTC.*
