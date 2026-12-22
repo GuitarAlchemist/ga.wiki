@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-12-20 15:53:53 +0000 | github-actions[bot] | chore(quality): mutation snapshot 2026-12-20 [skip ci] |
-| 2026-12-20 14:11:08 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-20 13:57:41 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-20 [skip ci] |
-| 2026-12-20 13:09:51 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-20 [skip ci] |
-| 2026-12-20 11:21:37 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-20 [skip ci] |
-| 2026-12-20 06:41:10 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-20T06:41Z [skip ci] |
-| 2026-12-19 13:56:06 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-19 13:44:31 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-19 [skip ci] |
-| 2026-12-19 13:04:04 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-19 [skip ci] |
-| 2026-12-19 11:12:50 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-19 [skip ci] |
-| 2026-12-19 08:20:10 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-19T08:20Z [skip ci] |
-| 2026-12-18 14:48:11 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
-| 2026-12-18 14:32:08 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-18 [skip ci] |
-| 2026-12-18 13:44:29 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-18 [skip ci] |
-| 2026-12-18 11:45:06 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-18 [skip ci] |
-| 2026-12-18 06:49:05 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-18T06:49Z [skip ci] |
-| 2026-12-18 02:18:27 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-18 [skip ci] |
-| 2026-12-18 02:17:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-18T02-17-00Z.json [skip ci] |
-| 2026-12-18 02:17:15 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-18 [skip ci] |
-| 2026-12-17 21:16:42 -0500 | Stephane Pareilleux | fix(chat): route explicit major-scale follow-ups without a model (#1006) |
+| 2026-12-22 13:09:18 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-22 [skip ci] |
+| 2026-12-21 21:52:18 +0000 | github-actions[bot] | chore(quality): weekly digest 2026-W52 [skip ci] |
+| 2026-12-21 19:52:17 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-21T19:52Z [skip ci] |
+| 2026-12-21 17:42:21 +0000 | github-actions[bot] | chore(context): daily decay report [skip ci] |
+| 2026-12-21 17:35:36 +0000 | github-actions[bot] | chore(quality): readme-drift snapshot 2026-12-21 [skip ci] |
+| 2026-12-21 17:26:01 +0000 | github-actions[bot] | chore(quality): invariants snapshot 2026-12-21 [skip ci] |
+| 2026-12-21 16:46:47 +0000 | github-actions[bot] | chore(quality): embeddings snapshot 2026-12-21 [skip ci] |
+| 2026-12-21 13:46:51 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-21 [skip ci] |
+| 2026-12-20 18:40:06 +0000 | github-actions[bot] | chore(presence): snapshot 2026-12-20T18:40Z [skip ci] |
+| 2026-12-20 17:11:04 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-20 [skip ci] |
+| 2026-12-20 17:10:01 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-20T17-09-59Z.json [skip ci] |
+| 2026-12-20 17:09:48 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-20 [skip ci] |
+| 2026-12-20 17:09:39 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-20T17-09-32Z.json [skip ci] |
+| 2026-12-20 12:09:23 -0500 | Stephane Pareilleux | Merge pull request #1011 from GuitarAlchemist/chore/remove-sentrux |
+| 2026-12-20 12:09:18 -0500 | Stephane Pareilleux | Merge pull request #1013 from GuitarAlchemist/chore/root-cleanup-2 |
+| 2026-12-20 12:09:12 -0500 | Stephane Pareilleux | Merge pull request #1012 from GuitarAlchemist/chore/retire-unused-tooling |
+| 2026-12-20 17:02:19 +0000 | github-actions[bot] | chore(quality): snapshot 2026-12-20 [skip ci] |
+| 2026-12-20 17:01:46 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-20T17-01-43Z.json [skip ci] |
+| 2026-12-20 17:01:17 +0000 | github-actions[bot] | chore(quality): post-merge smoke 2026-12-20T17-01-08Z.json [skip ci] |
+| 2026-12-20 17:01:08 +0000 | github-actions[bot] | chore(fleet): fleet-status snapshot 2026-12-20 [skip ci] |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-20 16:37 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-22 13:55 UTC.*

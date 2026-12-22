@@ -19,10 +19,6 @@
 .claude/workflows
 .config
 .devcontainer
-.playwright-mcp
-.sentrux
-.superpowers
-.superpowers/brainstorm
 AllProjects.AppHost
 AllProjects.AppHost/Properties
 AllProjects.ServiceDefaults
@@ -43,6 +39,10 @@ Apps/ga-dashboard
 Apps/ga-graphiti-service
 Apps/ga-server
 Apps/hand-pose-service
+Apps/sound-bank-service
+Assets
+Assets/Downloaded
+Benchmarks
 ```
 
 ---
